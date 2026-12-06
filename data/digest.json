@@ -1,9 +1,43 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T18:06:31Z",
+ "generated_at": "2026-12-06T00:12:18Z",
  "window_hours": 72,
  "notes": "events: changes detected by the collector in the last window_hours, newest first. Filter by detected_at against the scan's own lookback window. active: current state of each tracked condition. context: latest NWS text products for interpretation. health: per-source status; anything not ok is a GAP.",
  "events": [
+  {
+   "detail": {
+    "id": "d033b403-4668-4dcb-ba38-cd39ffd8b19e"
+   },
+   "detected_at": "2026-12-06T00:12:18Z",
+   "id": "nws_products:55569c3d52d2",
+   "issued_at": "2026-12-05T19:49:00+00:00",
+   "key": "AFD",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New AFD from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
+  },
+  {
+   "detail": {
+    "id": "68156bf0-d178-4932-8b9a-b7626aa8a573"
+   },
+   "detected_at": "2026-12-06T00:12:18Z",
+   "id": "nws_products:01aa67dee4c7",
+   "issued_at": "2026-12-05T18:20:00+00:00",
+   "key": "HWO",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New HWO from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
+  },
   {
    "detail": {
     "number": "CDCHAN-00534",
@@ -894,7 +928,7 @@
   "forecast_rules": {
    "hard_freeze": {
     "crossed": false,
-    "worst": 32.0,
+    "worst": 30.0,
     "unit": "f",
     "worst_time": "2026-12-12T00:00:00Z",
     "dates": [],
@@ -905,7 +939,7 @@
    },
    "freezing_night": {
     "crossed": true,
-    "worst": 32.0,
+    "worst": 30.0,
     "unit": "f",
     "worst_time": "2026-12-12T00:00:00Z",
     "dates": [
@@ -918,9 +952,9 @@
    },
    "dangerous_heat": {
     "crossed": false,
-    "worst": 74.0,
+    "worst": 71.0,
     "unit": "f",
-    "worst_time": "2026-12-05T20:00:00Z",
+    "worst_time": "2026-12-07T17:00:00Z",
     "dates": [],
     "threshold": 105.0,
     "op": "ge",
@@ -929,9 +963,9 @@
    },
    "hot_day": {
     "crossed": false,
-    "worst": 74.0,
+    "worst": 71.0,
     "unit": "f",
-    "worst_time": "2026-12-05T20:00:00Z",
+    "worst_time": "2026-12-07T17:00:00Z",
     "dates": [],
     "threshold": 100.0,
     "op": "ge",
@@ -940,9 +974,9 @@
    },
    "damaging_wind": {
     "crossed": false,
-    "worst": 21.9,
+    "worst": 23.0,
     "unit": "mph",
-    "worst_time": "2026-12-07T06:00:00Z",
+    "worst_time": "2026-12-07T09:00:00Z",
     "dates": [],
     "threshold": 45.0,
     "op": "ge",
@@ -951,9 +985,9 @@
    },
    "heavy_rain_72h": {
     "crossed": false,
-    "worst": 0.64,
+    "worst": 0.42,
     "unit": "in",
-    "worst_time": "2026-12-05T18:00:00Z",
+    "worst_time": "2026-12-06T00:00:00Z",
     "dates": [],
     "threshold": 2.0,
     "op": "ge",
@@ -966,7 +1000,7 @@
     "site": "USGS-0209741090",
     "name": "CROOKED CREEK AT SCOTT KING ROAD NEAR BLANDS, NC",
     "stage_ft": 1.97,
-    "time": "2026-12-05T17:55:00+00:00",
+    "time": "2026-12-06T00:00:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -977,9 +1011,9 @@
    {
     "site": "USGS-0208675010",
     "name": "ELLERBE CREEK AT CLUB BOULEVARD AT DURHAM, NC",
-    "stage_ft": 1.06,
-    "time": "2026-12-05T17:55:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 1.07,
+    "time": "2026-12-05T23:55:00+00:00",
+    "rise_ft": 0.01,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -989,9 +1023,9 @@
    {
     "site": "USGS-02086849",
     "name": "ELLERBE CREEK NEAR GORMAN, NC",
-    "stage_ft": 0.73,
-    "time": "2026-12-05T17:00:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 0.88,
+    "time": "2026-12-06T00:00:00+00:00",
+    "rise_ft": 0.15,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1001,9 +1035,9 @@
    {
     "site": "USGS-02085039",
     "name": "ENO RIVER AT COLE MILL RD NR HUCKLEBERRY SPRING",
-    "stage_ft": 2.07,
-    "time": "2026-12-05T17:55:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.08,
+    "time": "2026-12-06T00:00:00+00:00",
+    "rise_ft": 0.01,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1013,9 +1047,9 @@
    {
     "site": "USGS-02085070",
     "name": "ENO RIVER NEAR DURHAM, NC",
-    "stage_ft": 2.18,
-    "time": "2026-12-05T17:50:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.22,
+    "time": "2026-12-05T23:50:00+00:00",
+    "rise_ft": 0.04,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1026,7 +1060,7 @@
     "site": "USGS-02085500",
     "name": "FLAT RIVER AT BAHAMA, NC",
     "stage_ft": 1.07,
-    "time": "2026-12-05T17:45:00+00:00",
+    "time": "2026-12-05T23:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1038,7 +1072,7 @@
     "site": "USGS-02086500",
     "name": "FLAT RIVER AT DAM NEAR BAHAMA, NC",
     "stage_ft": 1.41,
-    "time": "2026-12-05T17:45:00+00:00",
+    "time": "2026-12-05T23:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1050,7 +1084,7 @@
     "site": "USGS-02086799",
     "name": "GOOSE CREEK AT CAMDEN AVENUE AT DURHAM, NC",
     "stage_ft": 1.67,
-    "time": "2026-12-05T17:30:00+00:00",
+    "time": "2026-12-05T23:30:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1062,7 +1096,7 @@
     "site": "USGS-0208700550",
     "name": "LITTLE LICK CREEK AT NC HWY 98 AT OAK GROVE, NC",
     "stage_ft": 1.35,
-    "time": "2026-12-05T17:55:00+00:00",
+    "time": "2026-12-06T00:00:00+00:00",
     "rise_ft": 0.03,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1074,7 +1108,7 @@
     "site": "USGS-0208524975",
     "name": "LITTLE R BL LITTLE R TRIB AT FAIRNTOSH, NC",
     "stage_ft": 2.83,
-    "time": "2026-12-05T17:45:00+00:00",
+    "time": "2026-12-05T23:45:00+00:00",
     "rise_ft": 0.01,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1085,8 +1119,8 @@
    {
     "site": "USGS-0208521324",
     "name": "LITTLE RIVER AT SR1461 NEAR ORANGE FACTORY, NC",
-    "stage_ft": 0.38,
-    "time": "2026-12-05T17:15:00+00:00",
+    "stage_ft": 0.37,
+    "time": "2026-12-05T23:15:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1097,9 +1131,9 @@
    {
     "site": "USGS-02097314",
     "name": "NEW HOPE CREEK NEAR BLANDS, NC",
-    "stage_ft": 4.09,
-    "time": "2026-12-05T17:30:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 4.18,
+    "time": "2026-12-05T23:30:00+00:00",
+    "rise_ft": 0.09,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1109,9 +1143,9 @@
    {
     "site": "USGS-0209741955",
     "name": "NORTHEAST CREEK AT SR1100 NR GENLEE, NC",
-    "stage_ft": 4.22,
-    "time": "2026-12-05T17:45:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 4.37,
+    "time": "2026-12-05T23:45:00+00:00",
+    "rise_ft": 0.15,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1122,7 +1156,7 @@
     "site": "USGS-0209741387",
     "name": "NORTHEAST CREEK TRIB AT SR1182 NR LOWES GROVE, NC",
     "stage_ft": 2.05,
-    "time": "2026-12-05T17:45:00+00:00",
+    "time": "2026-12-05T23:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1133,9 +1167,9 @@
    {
     "site": "USGS-0209722970",
     "name": "SANDY CREEK AT CORNWALLIS RD NEAR DURHAM, NC",
-    "stage_ft": 2.05,
-    "time": "2026-12-05T17:45:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.06,
+    "time": "2026-12-05T23:45:00+00:00",
+    "rise_ft": 0.01,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1146,7 +1180,7 @@
     "site": "USGS-02097280",
     "name": "THIRD FORK CR AT WOODCROFT PARKWAY NR BLANDS, NC",
     "stage_ft": 1.31,
-    "time": "2026-12-05T17:00:00+00:00",
+    "time": "2026-12-06T00:00:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1157,8 +1191,8 @@
    {
     "site": "USGS-0209725960",
     "name": "THIRD FORK CREEK AT M.L. KING PARKWAY AT DURHAM,NC",
-    "stage_ft": 0.33,
-    "time": "2026-12-05T17:50:00+00:00",
+    "stage_ft": 0.31,
+    "time": "2026-12-05T23:50:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -1238,9 +1272,9 @@
    },
    {
     "date": "2026-12-06",
-    "category": 1,
-    "category_name": "Good",
-    "aqi": 48,
+    "category": 2,
+    "category_name": "Moderate",
+    "aqi": 53,
     "pollutant": "PM2.5",
     "area": "Durham County",
     "agency": "North Carolina DEQ - Division of Air Quality",
@@ -1251,7 +1285,18 @@
     "date": "2026-12-07",
     "category": 1,
     "category_name": "Good",
-    "aqi": 40,
+    "aqi": 35,
+    "pollutant": "PM2.5",
+    "area": "Durham County",
+    "agency": "North Carolina DEQ - Division of Air Quality",
+    "action_day": "false",
+    "discussion": ""
+   },
+   {
+    "date": "2026-12-08",
+    "category": 1,
+    "category_name": "Good",
+    "aqi": 35,
     "pollutant": "PM2.5",
     "area": "Durham County",
     "agency": "North Carolina DEQ - Division of Air Quality",
@@ -1289,18 +1334,18 @@
  },
  "context": {
   "afd": {
-   "id": "5bee6d3d-e65d-4981-85a1-e228b5dd6a82",
-   "issued": "2026-12-05T17:12:00+00:00",
-   "text": "\n000\nFXUS62 KRAH 051712\nAFDRAH\n\nArea Forecast Discussion\nNational Weather Service Raleigh NC\n1212 PM EST Sat Dec 5 2026\n\n.WHAT HAS CHANGED...\n\n* Updated the severe/heavy rain threat Sunday night in the key \n  message discussion 2 below.\n\n* The Dense Fog Advisory has been allowed to expire.\n\n* The next system late Sunday is trending wetter again and possibly \n  thundery late Sunday and Sunday night!\n\n&&\n\n.KEY MESSAGES...\nAs of 325 AM Saturday...\n\n1) Areas dense fog continue to develop. A Dense Fog Advisory \nissued through 1100 am today. A few showers early today. \n\n2) The next storm system has trended closer to our region, thus \nheavy rainfall possible late Sunday into early Monday. A few severe \nwind gusts will be possible Sunday night with a line of storms. Warm \ntemperatures through the cold frontal passage on Monday. Cooler with \nmore rain by mid-week.\n\n&&\n\n.DISCUSSION...\nAs of 325 AM Saturday...\n\nKEY MESSAGE 1... Areas dense fog continue to develop. A Dense Fog \nAdvisory issued through 1100 am today. A few showers early today. \n\nThe main cold front remained along the Appalachians and will only \nslowly move into central NC today and stall. The areas of dense fog \nand low stratus will continue to be dominate through mid-morning. \nThen the southerly flow will mix the boundary layer and scour our \nthe low stratus and fog by late morning. The dense fog advisory is \nfor visibilities of 1/4 mile or less and many areas will be only a \nfew hundred feet between 400 am and 800 am. Scattered showers will \ncontinue to quickly move NE across the region, with only a few areas \nexpected to get 0.10 of an inch. Most of the showers will move into \neastern NC by 12z as they weaken and die off. The afternoon will \nbecome partly sunny and warm. Highs will reach the lower to mid 70s. \n\nDue to the frontal stalling and light winds etc... we are expecting \nadditional low stratus and fog late tonight into early Sunday. \n\nSunday will be warm out ahead of the approaching system. Highs again \nwill be in the 70s.\n\nKEY MESSAGE 2... The next storm system has trended closer to our \nregion, thus heavy rainfall is possible late Sunday into early \nMonday. Warm temperatures will continue through the cold frontal \npassage on Monday. It will be cooler and more rain by mid-week.\n\nThe next storm system appears much for formidable for our region. \nThe mid/upper level trough will be pushing east into the TN Valley \nfrom the Midwest late Sunday, then push ENE across the central \nAppalachians and Mid-Atlantic states Sunday night and Monday. Since \nthe dynamics are expected to track just to our west and north, TN to \nWVA and VA, this is more favorable for stronger lift. \n\nIn addition, conditions will become more unstable with dew points \nrising into the more problematic mid 60s zone and temperatures \npossibly into the 70s, This occurs as the lingering synoptic \nboundary will be over the region returns north as a warm front as \nthe system approaches late Sunday. An organized line of \nthunderstorms should move east into the mountains Sunday evening. \nThen, there is a chance of some strong thunderstorms with isolated \ndamaging wind gusts that make it into portions of western NC Sunday \nevening. Some of these may make it across the mountains and over the \nPiedmont Sunday night. Even thought it will be well after dark, \nthere could still be some strong storms, even in eastern NC as the \nline progresses eastward into unusually high dew points for \nDecember. \n\nQPF has been beefed up in excess of 1 inch from Raleigh west, with \nlocally 1.5 possible in the NW Piedmont Sunday night and early \nMonday. \n\nMost of the convection will shift NE with the dynamics before the \ncold front moves through on Monday. Therefore, the CAA will be \ndelayed until Monday night. Highs should return to the 70s again \nMonday. \n\nDry weather and near normal temperatures will return for a day or so \nbefore the potential for a chillier and more stable rainfall \nWednesday.\n\n&&\n\n.AVIATION /18Z SATURDAY THROUGH THURSDAY/...\nAs of 1212 PM Saturday... \n\nA mixture of VFR/MVFR ceilings are still present across the \nterminals early this afternoon. The northern edge of these sub-VFR \nceilings are presently along and south of the Triad. We expect a \ngradual southward expansion of the VFR conditions, with MVFR slowest \nto erode at FAY. Some guidance suggests FAY may stay MVFR until 00z, \nbut our latest forecast went with the consensus of ~22z. Widespread \ndense fog is expected to develop again tonight, mainly between the \n03-06z time period, as winds go calm under a continued moist airmass \nin place. Some guidance suggests this may develop sooner or a bit \nlater than our current TAF forecast, though we again went with the \nconsensus. Highest confidence of fog appears to be at GSO/INT, \nthough all terminals are favored. If stratus is slow to erode at \nFAY, stratus may be more of an issue at that terminal.\n\nFog should gradually erode by 14z, with lingering low stratus up \nuntil 16-18z. A backdoor cold front will try to approach early \nSunday. Regardless if it moves through, easterly upslope flow will \nlikely keep conditions IFR or lower at GSO/INT up until 18z Sunday.\n\nOutlook: A strong cold front will bring scattered showers and storms \nSunday night into the early afternoon on Monday. Strong, gusty winds \nwill be possible even outside of storms, along with sub-VFR CIG/VIS \nconditions. A brief period of LLWS may be possible Sunday night, \nthough mechanical turbulence appears the more likely scenario. VFR \nreturns Tuesday behind a cold front. The next chance of sub-VFR \nconditions in rain comes Wednesday into Thursday with another system.\n\n&&\n\n.CLIMATE...\n\nRecord High Temperatures:\n\nDecember 5:\nKGSO: 74/2001\nKRDU: 76/2001\nKFAY: 79/1998\n\nDecember 7:\nKFAY: 79/1998\n\n\nRecord High Minimum Temperatures:\n\nDecember 5:\nKGSO: 61/1982\nKFAY: 64/1912\n\nDecember 7:\nKRDU: 59/1998\nKFAY: 61/1912\n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...Badgett \nAVIATION...Kren\nCLIMATE...RAH\n"
+   "id": "d033b403-4668-4dcb-ba38-cd39ffd8b19e",
+   "issued": "2026-12-05T19:49:00+00:00",
+   "text": "\n000\nFXUS62 KRAH 051949\nAFDRAH\n\nArea Forecast Discussion\nNational Weather Service Raleigh NC\n249 PM EST Sat Dec 5 2026\n\n.WHAT HAS CHANGED...\n\n* Widespread dense fog appears likely once again tonight into early \n  Sunday. Another Dense Fog Advisory may be needed.\n\n* The next system late Sunday continues to trend wetter.\n\n* The late Wednesday into Thursday system continues to trend drier.\n\n&&\n\n.KEY MESSAGES...\nAs of 245 PM Saturday...\n\n1) Areas of patchy to widespread dense fog are expected again \ntonight into early Sunday morning. \n\n2) Showers and isolated storms are expected on Sunday evening and \nnight, which may produce isolated to scattered flash flooding and \ndamaging wind gusts, with the greatest threat over the NW Piedmont. \nSome stratiform rain is then possible late Wednesday into Thursday \nof next week, but chances in a significant precipitation event then \nare decreasing.\n\n&&\n\n.DISCUSSION...\nAs of 245 PM Saturday...\n\nKEY MESSAGE 1... Areas of patchy to widespread dense fog are \nexpected again tonight into early Sunday morning.\n\nMuch of the morning fog eroded/lifted by 9-11 am today. In its wake, \nwe still have a widespread area of low stratus, currently mainly \nalong/south of the US-64 corridor. Westerly flow is starting to take \neffect, allowing the stratus to slowly erode from north to south. \nThe visible satellite imagery reveals this quite well, with an \nerosion of the low stratus across the Triad and Triangle. The \nstratus across the southern Piedmont and Sandhills to southern \nCoastal Plain may be a bit slower to erode, but most areas outside \nof that should see afternoon sunshine start to take over. \n\nForecast high temperatures are still on track, with values some 20-\ndegrees or so above average. The slower erosion of stratus may \nhinder getting close to record highs, but we are still likely to get \nwithin a few degrees of these records. The one exception may be at \nFayetteville, where clouds are more prevalent. \n\nMost guidance indicates clouds should clear out early this evening. \nAs that happens, with little to no change in the airmass, widespread \ndense fog is again forecast for most, if not all, of central NC. \nGuidance hints at a possibly later start, in the 8p to 12a time \nframe, persisting until Sunday morning. A backdoor cold front will \ntry to approach from the north tonight. Regardless if it reaches the \narea, easterly upslope flow will develop by sunrise. That will \npromote a rather cloudy start to Sunday, especially across the Triad \nand western Piedmont. Lows tonight will stay very mild in the 50s.\n\n\nKEY MESSAGE 2... Showers and isolated storms are expected on Sunday \nevening and night, which may produce isolated to scattered flash \nflooding and damaging wind gusts, with the greatest threat over the \nNW Piedmont. Some stratiform rain is then possible late Wednesday \ninto Thursday of next week, but chances in a significant \nprecipitation event then are decreasing.\n\nA surface cyclone over the middle MS Valley early Sunday will deepen \nand lift NE, tracking near Detroit and far southern Ontario and \nQuebec on Sunday afternoon and night. The associated closed \nmid/upper low will quickly transition to an open wave during this \ntime as it interacts with a sharp northern-stream trough digging \ninto the Great Lakes. This system will be stronger than yesterday \nand today's system, with a track closer to the southern Mid-\nAtlantic, though still well to our north and west. Strong moisture \nflux from a 40-60 kt south-southwesterly jet at 925 mb will cause it \nto be preceded by PW values 250-300% of normal as it approaches our \nregion, so moisture will be abundant. \n\nAn associated cold front that will sweep across on Monday \nmorning/afternoon, and ahead of it, a QLCS is likely to move east \nacross the area, reaching the NW Piedmont late Sunday afternoon or \nevening, spreading east across the rest of the northern Piedmont and \nnorthern Coastal Plain overnight Sunday night. The strongest mid and \nupper forcing will be over the TN/OH Valley, Appalachians, and \nNortheast US, but the GFS and ECMWF still depict 500 mb height falls \nof 4-6 dam across northern portions of central NC. Instability will \nbe fairly weak, with MUCAPE around 500 J/kg or less, but given the \nvery strong low-level flow and moisture transport, along with \npotential for training, localized heavy rainfall could be a threat, \nmainly in our northern zones. Both the GFS and ECMWF depict an axis \nof heavier rainfall from western NC into southern VA, but they have \nbeen waffling back and forth over whether it gets far enough SE to \nreach our CWA. Their overall trend from yesterday is wetter and \nfarther SE, and high-res guidance including the 12z HRRR and RRFS is \nsimilar in depicting a swath of 2-3 inch amounts reaching our far NW \nPiedmont, possibly extending east to our VA border counties. The \nREFS depicts 30-40%+ probabilities of 2+ inches in that region as \nwell. So WPC has extended the Day 2 Slight Risk (level 2 of 4) for \nexcessive rainfall into our NW Piedmont, with a Marginal Risk (level \n1 of 4) for most of the rest of central NC. It is worth nothing that \nthe high-res guidance depicts a sharp cutoff south of the heaviest \nrainfall axis, and the official QPF forecast is still less than half \nan inch from the Triangle south and east. So confidence in a heavy \nrainfall threat there is much less.\n\nAs for the convective threat, SPC has expanded the Slight Risk \n(level 2 of 5) for severe storms on Sunday evening/night to include \nour far northwestern and northern Piedmont. The main threat will be \ndamaging wind gusts as a squall line potentially moves east through \nthese areas. Dew points will surge into the 60s during this time, \nand wind profiles are certainly strong with the 40-50 kt low-level \njet and bulk shear of 50-60 kts. While surface-based instability \nlooks quite minimal (100-300 J/kg) based on forecast model soundings \nand the unfavorable diurnal timing, downward momentum from heavy \nshowers and storms could still bring some of those strong winds down \nto the surface. Slightly better boundary-layer instability may \ndevelop with surface heating across the south and east on Monday \nmorning and early afternoon ahead of the cold front. This could \nsupport additional thunderstorm development in those areas, and a \nstrong storm with damaging wind gusts can't be ruled out. But mid-to-\nupper-level forcing will be weaker by this time as the trough will \nbe well to our north and pulling farther away. So coverage should be \nmore scattered in nature. \n\nThe active El Nino pattern will continue with a southern stream wave \nthat tracks east from the Southern Plains on Wednesday. This may \nspawn a surface low over the northern Gulf that tracks NE along the \nSoutheast US coast and spreads some stratiform rain into central NC. \nThis solution continues to be supported by the GFS and a majority of \nGEFS, but the 12z ECMWF now depicts a flatter wave and suppressed \nsurface low that results in no rain during this time. AI guidance \nhas also trended much drier. So confidence in rain during this \nperiod continues to decrease.\n\nTemperatures will continue to be very warm ahead of Monday's cold \nfrontal passage, with highs in the upper 60s to mid 70s and lows \nMonday morning only dropping to the lower to mid 60s. It will turn \ncooler and more seasonable from Tuesday through the end of the week \nwith highs in the mid to upper 50s and lows mostly in the 30s.\n\n&&\n\n.AVIATION /18Z SATURDAY THROUGH THURSDAY/...\nAs of 1212 PM Saturday... \n\nA mixture of VFR/MVFR ceilings are still present across the \nterminals early this afternoon. The northern edge of these sub-VFR \nceilings are presently along and south of the Triad. We expect a \ngradual southward expansion of the VFR conditions, with MVFR slowest \nto erode at FAY. Some guidance suggests FAY may stay MVFR until 00z, \nbut our latest forecast went with the consensus of ~22z. Widespread \ndense fog is expected to develop again tonight, mainly between the \n03-06z time period, as winds go calm under a continued moist airmass \nin place. Some guidance suggests this may develop sooner or a bit \nlater than our current TAF forecast, though we again went with the \nconsensus. Highest confidence of fog appears to be at GSO/INT, \nthough all terminals are favored. If stratus is slow to erode at \nFAY, stratus may be more of an issue at that terminal.\n\nFog should gradually erode by 14z, with lingering low stratus up \nuntil 16-18z. A backdoor cold front will try to approach early \nSunday. Regardless if it moves through, easterly upslope flow will \nlikely keep conditions IFR or lower at GSO/INT up until 18z Sunday.\n\nOutlook: A strong cold front will bring scattered showers and storms \nSunday night into the early afternoon on Monday. Strong, gusty winds \nwill be possible even outside of storms, along with sub-VFR CIG/VIS \nconditions. A brief period of LLWS may be possible Sunday night, \nthough mechanical turbulence appears the more likely scenario. VFR \nreturns Tuesday behind a cold front. The next chance of sub-VFR \nconditions in rain comes Wednesday into Thursday with another system.\n\n&&\n\n.CLIMATE...\n\n\nRecord High Temperatures:\n\nDecember 5:\nKGSO: 74/2001\nKRDU: 76/2001\nKFAY: 79/1998\n\nDecember 7:\nKFAY: 79/1998\n\n\nRecord High Minimum Temperatures:\n\nDecember 5:\nKFAY: 64/1912\n\n\nRecord Precipitation:\n\nDecember 7:\nKGSO: 1.34/1974\n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...Danco/Kren \nAVIATION...Kren\nCLIMATE...RAH\n"
   },
   "hwo": {
-   "id": "e744d5fd-6a1e-4b38-b4f6-ee905790374c",
-   "issued": "2026-12-05T14:46:00+00:00",
-   "text": "\n000\nFLUS42 KRAH 051446\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n946 AM EST Sat Dec 5 2026\n\nNCZ007>011-021>028-038>043-073>078-083>086-088-089-061500-\nPerson-Granville-Vance-Warren-Halifax-Forsyth-Guilford-Alamance-\nOrange-Durham-Franklin-Nash-Edgecombe-Davidson-Randolph-Chatham-Wake-\nJohnston-Wilson-Stanly-Montgomery-Moore-Lee-Harnett-Wayne-Anson-\nRichmond-Scotland-Hoke-Cumberland-Sampson-\n946 AM EST Sat Dec 5 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nAreas of dense fog will again be possible tonight into Sunday\nmorning.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nThere is a Marginal Risk (level 1 of 5) of severe storms Sunday\nnight. The main threat will be isolated damaging wind gusts. There\nis also a chance of heavy rainfall which may lead to isolated \nflooding Sunday night.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation may be needed.\n\n$$\n"
+   "id": "68156bf0-d178-4932-8b9a-b7626aa8a573",
+   "issued": "2026-12-05T18:20:00+00:00",
+   "text": "\n000\nFLUS42 KRAH 051820\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n120 PM EST Sat Dec 5 2026\n\nNCZ008>011-025>028-040>043-073>078-083>086-088-089-061830-\nGranville-Vance-Warren-Halifax-Durham-Franklin-Nash-Edgecombe-\nChatham-Wake-Johnston-Wilson-Stanly-Montgomery-Moore-Lee-Harnett-\nWayne-Anson-Richmond-Scotland-Hoke-Cumberland-Sampson-\n120 PM EST Sat Dec 5 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...This afternoon and tonight.\n\nAreas of dense fog will again be possible tonight into Sunday\nmorning.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nThere is a Marginal Risk (level 1 of 5) of severe storms Sunday\nnight. The main threat will be isolated damaging wind gusts. There\nis also a chance of heavy rainfall, which may lead to isolated \nflooding Sunday night.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation may be needed.\n\n$$\n\nNCZ007-021>024-038-039-061830-\nPerson-Forsyth-Guilford-Alamance-Orange-Davidson-Randolph-\n120 PM EST Sat Dec 5 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...This afternoon and tonight.\n\nAreas of dense fog will again be possible tonight into Sunday\nmorning.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nThere is a Slight Risk (level 2 of 5) of severe storms Sunday night.\nThe main threat will be damaging wind gusts. There is also a Slight\nRisk (level 2 of 4) of excessive rainfall, which could favor isolated\nflash flooding Sunday night.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation may be needed.\n\n$$\n"
   },
   "twoat": {
    "text": "\u0001\n493 \nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams\n\n\u0003",
-   "fetched": "2026-12-05T18:06:31Z"
+   "fetched": "2026-12-06T00:12:18Z"
   }
  },
  "health": {
@@ -1308,224 +1353,224 @@
    "status": "ok",
    "message": "",
    "items": 0,
-   "events": 1,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "events": 0,
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "nws_forecast": {
    "status": "ok",
    "message": "",
    "items": 6,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "nws_products": {
    "status": "ok",
    "message": "",
    "items": 2,
    "events": 2,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "nhc_two": {
    "status": "ok",
    "message": "",
    "items": 1,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "usgs_gauges": {
    "status": "ok",
    "message": "",
    "items": 17,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "usdm": {
    "status": "ok",
    "message": "",
    "items": 6,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "city_durham": {
    "status": "ok",
    "message": "",
    "items": 19,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "federal_register": {
    "status": "ok",
    "message": "",
    "items": 1,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "openfema": {
    "status": "ok",
    "message": "",
    "items": 0,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "airnow": {
    "status": "ok",
    "message": "",
-   "items": 3,
+   "items": 4,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "ncga": {
    "status": "ok",
    "message": "",
    "items": 4,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "cdc_han": {
    "status": "ok",
    "message": "",
    "items": 10,
-   "events": 1,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "events": 0,
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:cdc_phep_program": {
    "status": "ok",
    "message": "",
    "items": 62,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:cdc_rrf": {
    "status": "ok",
    "message": "",
    "items": 53,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:nc_phpr": {
    "status": "ok",
    "message": "",
    "items": 68,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:nc_measles": {
    "status": "ok",
    "message": "",
    "items": 109,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:nc_resp_dashboard": {
    "status": "ok",
    "message": "",
    "items": 148,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:nc_resp_detail": {
    "status": "ok",
    "message": "",
    "items": 120,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:fluview": {
    "status": "ok",
    "message": "",
    "items": 500,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:beacon_us": {
    "status": "ok",
    "message": "",
-   "items": 74,
-   "events": 1,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "items": 36,
+   "events": 0,
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:ncagr_hpai": {
    "status": "ok",
    "message": "",
    "items": 76,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:ncdhhs_press": {
    "status": "ok",
    "message": "",
    "items": 60,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:ncdeq_press": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:ncdrought": {
    "status": "ok",
    "message": "",
    "items": 145,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:ncagr_press": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:ncfs_fire_danger": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:nc_daq_forecast": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:aspr_newsroom": {
    "status": "error",
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aspr.gov/news-updates/newsroom",
    "items": null,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
+   "last_attempt": "2026-12-06T00:12:18Z",
    "last_success": "2026-12-03T11:42:35Z"
   },
   "page:durham_county_news": {
@@ -1533,16 +1578,16 @@
    "message": "",
    "items": 85,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   },
   "page:duke_health_news": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-05T18:06:31Z",
-   "last_success": "2026-12-05T18:06:31Z"
+   "last_attempt": "2026-12-06T00:12:18Z",
+   "last_success": "2026-12-06T00:12:18Z"
   }
  }
 }
