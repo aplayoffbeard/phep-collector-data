@@ -1,9 +1,310 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T02:43:00Z",
+ "generated_at": "2026-12-12T02:34:20Z",
  "window_hours": 72,
  "notes": "events: changes detected by the collector in the last window_hours, newest first. Filter by detected_at against the scan's own lookback window. active: current state of each tracked condition. context: latest NWS text products for interpretation. health: per-source status; anything not ok is a GAP.",
  "events": [
+  {
+   "detail": {
+    "crossed": true,
+    "dates": [
+     "2026-12-16"
+    ],
+    "label": "Hard freeze (low 25 F or colder)",
+    "op": "le",
+    "previous_worst": 26.0,
+    "report": "events",
+    "threshold": 25.0,
+    "unit": "f",
+    "worst": 25.0,
+    "worst_time": "2026-12-17T00:00:00Z"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "nws_forecast:e7f04252b372",
+   "issued_at": "2026-12-11T23:24:05+00:00",
+   "key": "hard_freeze",
+   "kind": "crossed",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": "hard_freeze",
+   "section": "HAZARD",
+   "source": "nws_forecast",
+   "title": "Hard freeze (low 25 F or colder): forecast 25.0 f on 2026-12-16",
+   "url": "https://forecast.weather.gov/zipcity.php?inputstring=27701"
+  },
+  {
+   "detail": {
+    "description": "December 14-18: Installation of storm sewer begins on Morehead Avenue and continues on Arnette Avenue. Arnette Avenue (Proctor St to Morehead Ave) will be closed to through traffic and on-street parking during work hours.",
+    "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4353/639325303760000000",
+    "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4353",
+    "published": "2026-12-11T01:12:56Z",
+    "title": "Project Update | December 11, 2026"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "city_durham:a2af551a2226",
+   "issued_at": "2026-12-11T01:12:56Z",
+   "key": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4353/639325303760000000",
+   "kind": "new_item",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "city_durham",
+   "title": "Project Update | December 11, 2026",
+   "url": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4353"
+  },
+  {
+   "detail": {
+    "description": "December 14-18: Lane shifts/closures in Roxboro St. (Jackie Robinson Dr. to Pettigrew St.) and Morehead Ave. (Blackwell St. to Duke St.) Road closure in Dillard St. (Roxboro St. to Pettigrew St.) and a lane closure from E. Main to Ramseur streets.",
+    "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4354/639325324040000000",
+    "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4354",
+    "published": "2026-12-11T01:46:44Z",
+    "title": "Project Update | December 11, 2026"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "city_durham:4b6f2ef95d33",
+   "issued_at": "2026-12-11T01:46:44Z",
+   "key": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4354/639325324040000000",
+   "kind": "new_item",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "city_durham",
+   "title": "Project Update | December 11, 2026",
+   "url": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4354"
+  },
+  {
+   "detail": {
+    "description": "Most City of Durham offices, including City Hall and all non-emergency City facilities and operations, will close to the public on Thursday, December 24; Friday, December 25; and Friday, January 1, in observance of Christmas and New Year\u2019s.",
+    "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4352/639325799920000000",
+    "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4352",
+    "published": "2026-12-11T14:59:52Z",
+    "title": "City of Durham Announces Service Changes for Christmas and New Year\u2019s"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "city_durham:4c846bf2d640",
+   "issued_at": "2026-12-11T14:59:52Z",
+   "key": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4352/639325799920000000",
+   "kind": "new_item",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "city_durham",
+   "title": "City of Durham Announces Service Changes for Christmas and New Year\u2019s",
+   "url": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4352"
+  },
+  {
+   "detail": {
+    "abstract": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant visas. Specifically, DOL is amending its regulations governing the PERM program and Labor Condition Applications (LCAs) to incorporate changes to the computation of wage levels under the Department's four-tier prevailing wage structure based on the Occupational Employment and Wage Statistics (OEWS) wage survey administered by the Department's Bureau of Labor Statistics (BLS). These amendments will align prevailing wages with the wages paid to similarly employed U.S. workers, strengthen program integrity by discouraging the replacement of U.S. workers, and help ensure U.S. workers' wages and working conditions will not be adversely affected by these visa prog...",
+    "action": "Final rule.",
+    "agencies": "Labor Department, Employment and Training Administration",
+    "comments_close_on": null,
+    "effective_on": "2027-02-09",
+    "search": "ada_title_ii",
+    "type": "Rule"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "federal_register:6472b9a851cc",
+   "issued_at": "2026-12-11",
+   "key": "2026-25225",
+   "kind": "new_item",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "federal_register",
+   "title": "Rule: Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States (Labor Department, Employment and Training Administration)",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+  },
+  {
+   "detail": {
+    "abstract": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both.",
+    "action": "Final rule.",
+    "agencies": "Health and Human Services Department, Children and Families Administration",
+    "comments_close_on": null,
+    "effective_on": "2026-12-11",
+    "search": "ada_title_ii",
+    "type": "Rule"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "federal_register:dc0efb7d1b1d",
+   "issued_at": "2026-12-11",
+   "key": "2026-25172",
+   "kind": "new_item",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "federal_register",
+   "title": "Rule: Reducing Federal Burden for Head Start Programs (Health and Human Services Department, Children and Families Administration)",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+  },
+  {
+   "detail": {
+    "added_count": 2,
+    "added_lines": [
+     "From the Desk of the County Manager, December 11, 2026",
+     "Most Durham County Government Offices to Close for Winter Holidays an..."
+    ],
+    "category": "local",
+    "removed_count": 2
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "page:durham_county_news:1f67bca02de2",
+   "issued_at": null,
+   "key": "durham_county_news",
+   "kind": "page_changed",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:durham_county_news",
+   "title": "Durham County news: 2 new line(s) on page",
+   "url": "https://dconc.gov/county-departments/departments-a-e/county-manager/news-releases"
+  },
+  {
+   "detail": {
+    "id": "b1a4799b-dd91-4787-b9e8-75d2542fc7bd"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "nws_products:0dfc20124ee2",
+   "issued_at": "2026-12-12T00:00:00+00:00",
+   "key": "AFD",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New AFD from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
+  },
+  {
+   "detail": {
+    "id": "db249826-46eb-4654-bc8e-2bd8406169b8"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "nws_products:9f783d0c72c8",
+   "issued_at": "2026-12-11T10:33:00+00:00",
+   "key": "HWO",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New HWO from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
+  },
+  {
+   "detail": {
+    "description": "Share your feedback!",
+    "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4356/639326030940000000",
+    "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4356",
+    "published": "2026-12-11T21:24:54Z",
+    "title": "Phase One Designs Available for Comment - Duke and Gregson"
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "city_durham:4fd4d5cf55b4",
+   "issued_at": "2026-12-11T21:24:54Z",
+   "key": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4356/639326030940000000",
+   "kind": "new_item",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "city_durham",
+   "title": "Phase One Designs Available for Comment - Duke and Gregson",
+   "url": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4356"
+  },
+  {
+   "detail": {
+    "added_count": 89,
+    "added_lines": [
+     "Weekly US Influenza Surveillance Report: Key Updates for Week 48, ending December 5, 2026",
+     "Seasonal flu activity is elevated nationally.",
+     "31 high or very high jurisdictions",
+     "influenza-associated deaths occurring during the 2026-27 season were reported this week",
+     "bringing the total to 15 deaths this season.",
+     "Seasonal influenza surveillance is elevated nationally.",
+     "Although some indicators have decreased this week compared to last, this could be due to changes in healthcare seeking or reporting during the holidays rather than an indication that influenza activity has peaked. The country is still experiencing elevated influenza activity, which is expected to continue for several more weeks.",
+     "While influenza activity started early this season, that does not necessarily lead to a higher seasonal peak or greater severity overall.",
+     "During Week 48 (the week ending December 5, 2026), of the 1,013 influenza viruses reported by public health laboratories, 989 were influenza A and 24 were influenza B. Of the 776 influenza A viruses subtyped, 774 (99.7%) were influenza A(H1N1)pdm09 and 2 (0.3%) were A(H3N2).",
+     "The predominant circulating influenza viruses are A(H1N1) viruses, descendants of A(H1N1)pdm09 viruses, which emerged in 2009 and have circulated globally since. In recent months, different groups of A(H1N1) viruses have accumulated different genetic changes prompting the designation of subclade E. Subclade E viruses include virus groups E.1 to E.4, each of which have different combinations of genetic changes in their hemagglutinin (HA) genes.",
+     "Five pediatric deaths associated with seasonal influenza virus infection occurring during the 2026-2027 influenza season were reported to CDC this week for a total of 15 deaths this season.",
+     "The preliminary in-season severity assessment has classified the severity of influenza activity at this point in the season as low overall. For children (0-17 years) and adults (18-64 years), the severity of influenza is low while the severity of influenza for older adults (\u2265 65 years) is classified as moderate. The severity assessment for the season changes with flu activity.",
+     "CDC estimates that there have been at least 8,200,000 illnesses, 110,000 hospitalizations, and 6,400 deaths associated with flu so far this season.",
+     "CDC\u2019s FluSight forecasts predict at least a 70% chance of national increases in both flu hospital admissions and the percentage of emergency department visits due to flu for the week ending December 26. The number of new flu hospital admissions is forecast to range from 13,700 to 60,300 admissions. The national percentage of emergency department visits due to flu is forecast to range from 2% to 9.8%.",
+     "This week CDC observes National Influenza Vaccination Week, an annual reminder about the importance of flu vaccination before the winter holidays. With flu activity expected to continue for weeks, there is still time to benefit from vaccination this season. Influenza vaccines are available for persons aged 6 months and older. Influenza vaccination coverage estimates and influenza vaccine doses distributed for this season are available in FluVaxView.",
+     "Nationally, and in HHS regions 1, 2, 3, 4, 6, 9, and 10 the percentage of respiratory specimens testing positive for influenza virus in clinical laboratories decreased (change of greater than 0.5 percentage points) compared to the previous week. However, this may be due to a change in reporting and healthcare-seeking behavior associated with the recent holiday. The percentage of positive specimens increased in regions 5, 7, and 8. A(H1N1)pdm09 viruses were the most frequently reported influenza viruses by public health laboratories this week and this season. For regional and state level data and age group distribution, please visit FluView Interactive. Viruses known to be associated with recent receipt of live attenuated influenza vaccine (LAIV) or found upon further testing to be a vaccine virus are not included, as they are not circulating influenza viruses.",
+     "No. of specimens tested 66,085 648,331",
+     "No. of positive specimens (%) 10,650 (16.1%) 75,347 (11.6%)",
+     "Influenza A 10,500 (98.6%) 74,345 (98.7%)",
+     "Influenza B 150 (1.4%) 1,002 (1.3%)",
+     "No. of specimens tested 1,721 23,485",
+     "No. of positive specimens 1,013 13,490",
+     "Influenza A 989 (97.6%) 13,275 (98.4%)",
+     "Subtyping performed 776 (78.5%) 11,731 (88.4%)",
+     "(H1N1)pdm09 774 (99.7%) 11,599 (98.9%)",
+     "H3N2 2 (0.3%) 126 (1.1%)",
+     "Subtyping not performed 213 (21.5%) 1,544 (11.6%)",
+     "Influenza B 24 (2.4%) 215 (1.6%)",
+     "No new confirmed human infections with a novel influenza virus were reported to CDC this week. To date, human-to-human transmission of avian influenza A(H5) virus has not been identified in the United States.",
+     "An up-to-date summary of human cases in the United States since 2024, by state and exposure source, is available at www.cdc.gov/bird-flu/situation-summary/index.html.",
+     ". These data are used to monitor evolutionary changes that continually occur in influenza viruses circulating in humans and to compare how similar currently circulating influenza viruses are relative to the reference viruses used in the production of current influenza vaccines. CDC also tests susceptibility of circulating influenza viruses to currently recommended antiviral medications, including the neuraminidase inhibitors (oseltamivir, zanamivir, and peramivir) and the polymerase acidic protein (PA) endonuclease inhibitor baloxavir. The HA clade and subclades are assigned using Nextclade (https://clades.nextstrain.org",
+     "CDC has genetically characterized 511 influenza viruses collected since October 4, 2026.",
+     "5a.2a.1 462 (100%) E",
+     "2a.3a.1 24 (100%) K 23 (95.8%)",
+     "3a.2 25 (100%) C.3.1 2 (8.0%)",
+     "(H3N2 viruses) using antisera that ferrets make after being infected with reference viruses representing the 2026-2027 Northern Hemisphere recommended cell-, recombinant- and nucleic acid-based vaccine viruses. Antigenic differences between viruses are determined by comparing how well the antibodies made against the vaccine reference viruses recognize the circulating viruses that have been grown in cell culture. Ferret antisera are useful because antibodies raised against a particular virus can often recognize small changes in the surface proteins of other viruses. In HI assays, viruses with similar antigenic properties have antibody titer differences of less than or equal to 4-fold when compared to the reference (vaccine) virus. In HINT, viruses with similar antigenic properties have antibody neutralization titer differences of less than 8-fold. Viruses selected for antigenic characterization are a subset of the recent genetically characterized viruses and are chosen based on the genetic changes in their surface proteins and may not be proportional to the number of such viruses circulating in the United States",
+     "Following usual reporting practices, because there are ample A(H1N1)pdm09 viruses collected since October 4, 2026 (the start of the 2026-2027 season) and available for antigenic characterization, CDC reports out antigenic data on A(H1N1) viruses since that time. Since there are fewer A(H3N2) and B viruses circulating, CDC will continue reporting antigenic data for those viruses going back to May 24, 2026, until ample data are available.",
+     "A(H3N2): Since May 24, 2026, 43 A(H3N2) viruses were antigenically characterized by HI or HINT, and all were well-recognized (reacting at titers that were within 4-fold of the homologous virus titer in HI or reacting at titers that were less than 8-fold of the homologous virus in HINT) by ferret antisera to cell-grown A/Darwin/1415/2025-like reference viruses representing the A(H3N2) component for the cell-, recombinant- and nucleic acid-based influenza vaccines.",
+     "B/Victoria: Since May 24, 2026, 53 influenza B/Victoria-lineage viruses were antigenically characterized by HI, and all were well-recognized (reacting at titers that were within 4-fold of the homologous virus titer) by ferret antisera to cell-grown B/Pennsylvania/14/2025-like reference viruses representing the B/Victoria component for the cell-, recombinant- and nucleic acid-based influenza vaccines.",
+     "Viruses Tested 514 464 24 26"
+    ],
+    "category": "surveillance",
+    "removed_count": 112
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "page:fluview:b27a209a1573",
+   "issued_at": null,
+   "key": "fluview",
+   "kind": "page_changed",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:fluview",
+   "title": "CDC FluView weekly report: 89 new line(s) on page",
+   "url": "https://www.cdc.gov/fluview/surveillance/index.html"
+  },
+  {
+   "detail": {
+    "added_count": 4,
+    "added_lines": [
+     "State certifies new state record for Cottonwick Grunt",
+     "December 11, 2026",
+     "The NC Department of Environmental Quality\u2019s Division of Marine Fisheries (DMF) recently established a new species state record for a Cottonwick Grunt (Haemulon melanurum).",
+     "Brendan Webb of Holly Ridge caught the 2-pound, 1.28-ounce fish on Aug. 31. Prior to this there was no state record or recognized International Game Fish Association (IGFA) World Record."
+    ],
+    "category": "news",
+    "removed_count": 2
+   },
+   "detected_at": "2026-12-12T02:34:20Z",
+   "id": "page:ncdeq_press:a485931439b0",
+   "issued_at": null,
+   "key": "ncdeq_press",
+   "kind": "page_changed",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:ncdeq_press",
+   "title": "NC DEQ press releases: 4 new line(s) on page",
+   "url": "https://www.deq.nc.gov/news/press-release"
+  },
   {
    "detail": {
     "current": {
@@ -431,78 +732,19 @@
    "source": "page:ncdeq_press",
    "title": "NC DEQ press releases: 2 new line(s) on page",
    "url": "https://www.deq.nc.gov/news/press-release"
-  },
-  {
-   "detail": {
-    "id": "c664254f-4994-4018-96e2-3b02b7bf31ca"
-   },
-   "detected_at": "2026-12-08T21:26:31Z",
-   "id": "nws_products:e02988b8b790",
-   "issued_at": "2026-12-08T18:15:00+00:00",
-   "key": "AFD",
-   "kind": "new_product",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CONTEXT",
-   "source": "nws_products",
-   "title": "New AFD from NWS RAH",
-   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
-  },
-  {
-   "detail": {
-    "id": "b04da90a-3358-4567-8a06-32db8a7e7b9c"
-   },
-   "detected_at": "2026-12-08T21:26:31Z",
-   "id": "nws_products:f731e9d37649",
-   "issued_at": "2026-12-08T10:57:00+00:00",
-   "key": "HWO",
-   "kind": "new_product",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CONTEXT",
-   "source": "nws_products",
-   "title": "New HWO from NWS RAH",
-   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
-  },
-  {
-   "detail": {
-    "added_count": 6,
-    "added_lines": [
-     "North Carolina marinas recognized for commitment to protecting coastal waters",
-     "December 8, 2026",
-     "The N.C. Department of Environmental Quality\u2019s Division of Coastal Management (DCM) is highlighting this fall\u2019s N.C. Clean Marina certifications and recertifications, recognizing coastal marinas for their commitment to environmental stewardship. In 2026, DCM recertified 18 Clean Marinas, certified three new Clean Marinas and enrolled 27 new Clean Boaters through the North Carolina Clean Marina and Clean Boater programs, further expanding efforts to promote environmentally responsible boating practices and protect North Carolina\u2019s coastal waters.",
-     "Reminder: State Water Infrastructure Authority to meet in person, and via teleconference on Dec. 9, 2026",
-     "December 7, 2026",
-     "The State Water Infrastructure Authority will meet in person and via teleconference on Wednesday, December 9, 2026, from 9 a.m. to 4:30 p.m."
-    ],
-    "category": "news",
-    "removed_count": 5
-   },
-   "detected_at": "2026-12-08T21:26:31Z",
-   "id": "page:ncdeq_press:40f416494500",
-   "issued_at": null,
-   "key": "ncdeq_press",
-   "kind": "page_changed",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CANDIDATE",
-   "source": "page:ncdeq_press",
-   "title": "NC DEQ press releases: 6 new line(s) on page",
-   "url": "https://www.deq.nc.gov/news/press-release"
   }
  ],
  "active": {
   "nws_alerts": [],
   "forecast_rules": {
    "hard_freeze": {
-    "crossed": false,
-    "worst": 26.0,
+    "crossed": true,
+    "worst": 25.0,
     "unit": "f",
-    "worst_time": "2026-12-12T00:00:00Z",
-    "dates": [],
+    "worst_time": "2026-12-17T00:00:00Z",
+    "dates": [
+     "2026-12-16"
+    ],
     "threshold": 25.0,
     "op": "le",
     "label": "Hard freeze (low 25 F or colder)",
@@ -510,15 +752,15 @@
    },
    "freezing_night": {
     "crossed": true,
-    "worst": 26.0,
+    "worst": 25.0,
     "unit": "f",
-    "worst_time": "2026-12-12T00:00:00Z",
+    "worst_time": "2026-12-17T00:00:00Z",
     "dates": [
      "2026-12-11",
-     "2026-12-12",
      "2026-12-15",
      "2026-12-16",
-     "2026-12-17"
+     "2026-12-17",
+     "2026-12-18"
     ],
     "threshold": 32.0,
     "op": "le",
@@ -549,7 +791,7 @@
    },
    "damaging_wind": {
     "crossed": false,
-    "worst": 28.8,
+    "worst": 24.2,
     "unit": "mph",
     "worst_time": "2026-12-14T16:00:00Z",
     "dates": [],
@@ -560,9 +802,9 @@
    },
    "heavy_rain_72h": {
     "crossed": false,
-    "worst": 0.2,
+    "worst": 1.28,
     "unit": "in",
-    "worst_time": "2026-12-11T00:00:00Z",
+    "worst_time": "2026-12-12T06:00:00Z",
     "dates": [],
     "threshold": 2.0,
     "op": "ge",
@@ -574,8 +816,8 @@
    {
     "site": "USGS-0209741090",
     "name": "CROOKED CREEK AT SCOTT KING ROAD NEAR BLANDS, NC",
-    "stage_ft": 1.99,
-    "time": "2026-12-11T02:30:00+00:00",
+    "stage_ft": 1.96,
+    "time": "2026-12-12T02:25:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -586,8 +828,8 @@
    {
     "site": "USGS-0208675010",
     "name": "ELLERBE CREEK AT CLUB BOULEVARD AT DURHAM, NC",
-    "stage_ft": 1.15,
-    "time": "2026-12-11T02:30:00+00:00",
+    "stage_ft": 1.11,
+    "time": "2026-12-12T02:25:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -598,8 +840,8 @@
    {
     "site": "USGS-02086849",
     "name": "ELLERBE CREEK NEAR GORMAN, NC",
-    "stage_ft": 0.99,
-    "time": "2026-12-11T02:00:00+00:00",
+    "stage_ft": 0.94,
+    "time": "2026-12-12T02:00:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -610,8 +852,8 @@
    {
     "site": "USGS-02085039",
     "name": "ENO RIVER AT COLE MILL RD NR HUCKLEBERRY SPRING",
-    "stage_ft": 2.31,
-    "time": "2026-12-11T02:30:00+00:00",
+    "stage_ft": 2.28,
+    "time": "2026-12-12T02:25:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -622,8 +864,8 @@
    {
     "site": "USGS-02085070",
     "name": "ENO RIVER NEAR DURHAM, NC",
-    "stage_ft": 2.44,
-    "time": "2026-12-11T02:20:00+00:00",
+    "stage_ft": 2.41,
+    "time": "2026-12-12T02:20:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -634,8 +876,8 @@
    {
     "site": "USGS-02085500",
     "name": "FLAT RIVER AT BAHAMA, NC",
-    "stage_ft": 1.42,
-    "time": "2026-12-11T01:45:00+00:00",
+    "stage_ft": 1.39,
+    "time": "2026-12-12T01:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -647,7 +889,7 @@
     "site": "USGS-02086500",
     "name": "FLAT RIVER AT DAM NEAR BAHAMA, NC",
     "stage_ft": 1.54,
-    "time": "2026-12-11T01:45:00+00:00",
+    "time": "2026-12-12T01:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -658,8 +900,8 @@
    {
     "site": "USGS-02086799",
     "name": "GOOSE CREEK AT CAMDEN AVENUE AT DURHAM, NC",
-    "stage_ft": 1.75,
-    "time": "2026-12-11T01:30:00+00:00",
+    "stage_ft": 1.72,
+    "time": "2026-12-12T01:30:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -670,8 +912,8 @@
    {
     "site": "USGS-0208700550",
     "name": "LITTLE LICK CREEK AT NC HWY 98 AT OAK GROVE, NC",
-    "stage_ft": 1.51,
-    "time": "2026-12-11T02:30:00+00:00",
+    "stage_ft": 1.47,
+    "time": "2026-12-12T02:25:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -682,8 +924,8 @@
    {
     "site": "USGS-0208524975",
     "name": "LITTLE R BL LITTLE R TRIB AT FAIRNTOSH, NC",
-    "stage_ft": 2.75,
-    "time": "2026-12-11T01:45:00+00:00",
+    "stage_ft": 2.76,
+    "time": "2026-12-12T01:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -694,8 +936,8 @@
    {
     "site": "USGS-0208521324",
     "name": "LITTLE RIVER AT SR1461 NEAR ORANGE FACTORY, NC",
-    "stage_ft": 0.64,
-    "time": "2026-12-11T02:15:00+00:00",
+    "stage_ft": 0.62,
+    "time": "2026-12-12T02:15:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -706,8 +948,8 @@
    {
     "site": "USGS-02097314",
     "name": "NEW HOPE CREEK NEAR BLANDS, NC",
-    "stage_ft": 4.51,
-    "time": "2026-12-11T01:30:00+00:00",
+    "stage_ft": 4.53,
+    "time": "2026-12-12T01:30:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -718,8 +960,8 @@
    {
     "site": "USGS-0209741955",
     "name": "NORTHEAST CREEK AT SR1100 NR GENLEE, NC",
-    "stage_ft": 4.65,
-    "time": "2026-12-11T01:45:00+00:00",
+    "stage_ft": 4.8,
+    "time": "2026-12-12T01:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -730,8 +972,8 @@
    {
     "site": "USGS-0209741387",
     "name": "NORTHEAST CREEK TRIB AT SR1182 NR LOWES GROVE, NC",
-    "stage_ft": 2.64,
-    "time": "2026-12-11T01:45:00+00:00",
+    "stage_ft": 2.31,
+    "time": "2026-12-12T01:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -742,8 +984,8 @@
    {
     "site": "USGS-0209722970",
     "name": "SANDY CREEK AT CORNWALLIS RD NEAR DURHAM, NC",
-    "stage_ft": 2.15,
-    "time": "2026-12-11T01:45:00+00:00",
+    "stage_ft": 2.18,
+    "time": "2026-12-12T01:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -754,8 +996,8 @@
    {
     "site": "USGS-02097280",
     "name": "THIRD FORK CR AT WOODCROFT PARKWAY NR BLANDS, NC",
-    "stage_ft": 1.42,
-    "time": "2026-12-11T02:00:00+00:00",
+    "stage_ft": 1.39,
+    "time": "2026-12-12T02:00:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -766,8 +1008,8 @@
    {
     "site": "USGS-0209725960",
     "name": "THIRD FORK CREEK AT M.L. KING PARKWAY AT DURHAM,NC",
-    "stage_ft": 0.44,
-    "time": "2026-12-11T02:20:00+00:00",
+    "stage_ft": 0.4,
+    "time": "2026-12-12T02:20:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -797,6 +1039,20 @@
    },
    "latest": [
     {
+     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4356/639326030940000000",
+     "title": "Phase One Designs Available for Comment - Duke and Gregson",
+     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4356",
+     "published": "2026-12-11T21:24:54Z",
+     "description": "Share your feedback!"
+    },
+    {
+     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4352/639325799920000000",
+     "title": "City of Durham Announces Service Changes for Christmas and New Year\u2019s",
+     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4352",
+     "published": "2026-12-11T14:59:52Z",
+     "description": "Most City of Durham offices, including City Hall and all non-emergency City facilities and operations, will close to the public on Thursday, December 24; Friday, December 25; and Friday, January 1, in observance of Christmas and New Year\u2019s."
+    },
+    {
      "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4355/639325329000000000",
      "title": "Project Update | November 2026",
      "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4355",
@@ -804,47 +1060,22 @@
      "description": "Update: The design team continues with preliminary engineering and design efforts and a focus on an accelerated schedule. Design for Phase 2 is currently at the 30% milestone. The initial design schedule targeted December 2026 for 30% design completion."
     },
     {
-     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4351/639319875600000000",
-     "title": "Lithium-Ion Batteries Must be Disposed of at Hazardous Waste Sites",
-     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4351",
-     "published": "2026-12-04T18:26:00Z",
-     "description": "It is now illegal in North Carolina to dispose of lithium-ion batteries in the landfill. These items must be dropped off at hazardous waste handling sites like our Waste Disposal and Recycling Center."
+     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4354/639325324040000000",
+     "title": "Project Update | December 11, 2026",
+     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4354",
+     "published": "2026-12-11T01:46:44Z",
+     "description": "December 14-18: Lane shifts/closures in Roxboro St. (Jackie Robinson Dr. to Pettigrew St.) and Morehead Ave. (Blackwell St. to Duke St.) Road closure in Dillard St. (Roxboro St. to Pettigrew St.) and a lane closure from E. Main to Ramseur streets."
     },
     {
-     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4332/639319866600000000",
-     "title": "Durham Police Announce Strategic Gun Violence Reduction Initiative",
-     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4332",
-     "published": "2026-12-04T18:11:00Z",
-     "description": "On December 4, 2026, the Durham Police Department announced the launch of its Strategic Gun Violence Reduction Initiative in response to the Durham Summit on Saving Lives held earlier this year by the City of Durham and Durham County."
-    },
-    {
-     "guid": "https://cvcpl.us/j69QmCb/639319810570000000",
-     "title": "City Connect: Making Progress on Our Affordable Housing Goals",
-     "link": "https://cvcpl.us/j69QmCb",
-     "published": "2026-12-04T16:37:37Z",
-     "description": "City Connect is a bi-weekly digital newsletter published on Fridays. You can get an update from City Manager Bo Ferguson as well as highlights on programs and activities making an impact across Durham."
-    },
-    {
-     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4348/639319694530000000",
-     "title": "Project Update | December 4, 2026",
-     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4348",
-     "published": "2026-12-04T13:24:13Z",
-     "description": "December 7-11: Lane shifts/closures in Roxboro St. (Jackie Robinson Dr. to Pettigrew St.) and Morehead Ave. (Blackwell St. to Duke St.) Road closure in Dillard St. (Roxboro St. to Pettigrew St.) Lane closures in Blackwell St. (Jackie Robinson to Morehead)"
+     "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4353/639325303760000000",
+     "title": "Project Update | December 11, 2026",
+     "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4353",
+     "published": "2026-12-11T01:12:56Z",
+     "description": "December 14-18: Installation of storm sewer begins on Morehead Avenue and continues on Arnette Avenue. Arnette Avenue (Proctor St to Morehead Ave) will be closed to through traffic and on-street parking during work hours."
     }
    ]
   },
   "air_quality": [
-   {
-    "date": "2026-12-10",
-    "category": 2,
-    "category_name": "Moderate",
-    "aqi": 55,
-    "pollutant": "PM2.5",
-    "area": "Durham County",
-    "agency": "North Carolina DEQ - Division of Air Quality",
-    "action_day": "false",
-    "discussion": ""
-   },
    {
     "date": "2026-12-11",
     "category": 1,
@@ -872,6 +1103,17 @@
     "category": 1,
     "category_name": "Good",
     "aqi": 48,
+    "pollutant": "PM2.5",
+    "area": "Durham County",
+    "agency": "North Carolina DEQ - Division of Air Quality",
+    "action_day": "false",
+    "discussion": ""
+   },
+   {
+    "date": "2026-12-14",
+    "category": 1,
+    "category_name": "Good",
+    "aqi": 43,
     "pollutant": "PM2.5",
     "area": "Durham County",
     "agency": "North Carolina DEQ - Division of Air Quality",
@@ -909,18 +1151,18 @@
  },
  "context": {
   "afd": {
-   "id": "e6f6eb74-70ea-4558-8485-c66e7074039c",
-   "issued": "2026-12-11T00:21:00+00:00",
-   "text": "\n000\nFXUS62 KRAH 110021\nAFDRAH\n\nArea Forecast Discussion\nNational Weather Service Raleigh NC\n721 PM EST Thu Dec 10 2026\n\n.WHAT HAS CHANGED...\n\n* Increased confidence in a band of rain late this afternoon and \n  evening, primarily to the north of US-64.\n\n&&\n\n.KEY MESSAGES...\nAs of 255 PM Thursday...\n\n1) A band of rain is expected to move through the area tonight, \nprimarily during the afternoon and evening hours. Scattered \nthunderstorms will be possible in the band of rain, some of which \ncould produce graupel or small hail.\n\n2) A frontal system will bring widespread rain, gusty winds, and a \nchance for a few strong thunderstorms across central NC late Sunday \nthrough Monday. \n\n&&\n\n.DISCUSSION...\nAs of 255 PM Thursday...\n\nKEY MESSAGE 1... A band of rain is expected to move through the area \ntonight, primarily during the afternoon and evening hours. Scattered \nthunderstorms will be possible in the band of rain, some of which \ncould produce graupel or small hail.\n\nAs of 1pm, just spotty drizzle and light rain remain across the \nforecast area. Radar echoes are just starting to develop across \nwestern North Carolina in association with an upper level shortwave, \nand coverage is expected to blossom over the next couple of hours. A \ncold front approaching from the west, while not responsible for the \narea of rain itself, should give some extra dynamical support as it \nreaches the shortwave. While mixed layer instability is going to be \nminimal, it should be enough to allow at least some isolated \nthunderstorm development in the area of rain. Steep low- and mid-\nlevel lapse rates will combine with the instability to bring the \npotential for some small hail and/or graupel. Since there will be no \nwarm nose in the vertical sounding, this will not be a case of snow \nfalling in a warmer layer, melting, then refreezing lower in the \natmosphere as sleet. Similarly, surface temperatures will not be \ncold enough to support snow outside of the mountains. While the band \nof rain may extend to the south of US-64, any convection, hail, \nand/or graupel should remain to the north of US-64. In addition, \nthere could be some brief gusty winds up to 30 mph as the cold front \npasses through. Nearly all precipitation should move to the east by \nmidnight, although an isolated shower could remain east of I-95 \nafter that time. Overnight lows will be in the mid and upper 30s.\n \n\n\nKEY MESSAGE 2... A frontal system will bring widespread rain, gusty \nwinds, and a chance for a few strong thunderstorms across central NC \nlate Sunday through Monday.\n\nThe next chance for widespread rain will come from potentially a \npair of low pressure systems moving across the eastern US. The \nstronger and main low looks to form in the south central US Sunday \nnight and move to our northwest and through the Ohio River Valley \nthrough Monday. Some global models and ensemble guidance also \nsuggest that another low will form somewhere along the southeast \ncoast and move north near or through central NC. There is still a \nlot of spread in regards to this secondary low, leading to high \nuncertainty in the timing and exact location of the highest rainfall \ntotals and the exact timing. Regardless, it looks like light rain \ncould start as early as Sunday afternoon before rainfall rates and \nintensity are maximized late Sunday night through Monday morning, \npotentially sticking around later in the day Monday. The LREF \ncluster analysis guidance is suggesting that between Sunday evening \nand Monday evening, about an inch or more of rain may fall. The 50th \npercentile of all 4 clusters are showing over an inch of rain at \nleast in southern areas of the CWA, with 2 clusters showing over 1 \ninch everywhere. The end time of the rain is also highly variable \nbetween model runs, with rain expected to end sometime on Monday. If \nrain does occur into the afternoon and evening on Monday, a \nconditional strong to severe thunderstorm threat may occur. Model \nguidance is suggesting that there should be little CAPE for storms \nto work with, but adequate shear. \n\nAfterwards, a cold front will pass through the region Monday \nnight/Tuesday morning. The fropa is expected to be mainly dry and \nreturn the region to seasonably cool temperatures. \n\n&&\n\n.AVIATION /00Z FRIDAY THROUGH TUESDAY/...\nAs of 700 PM Thursday... \n\n24 hour TAF period: A line of showers with isolated embedded storms \ncontinues to push east across central NC. It is now past INT and \nGSO, with VFR already returning to INT and expected to return at GSO \nwithin the next hour as low clouds clear out. East of the line, \nwidespread MVFR/IFR ceilings and some MVFR visibilities from mist \nand light rain will persist this evening. A few showers are also \npossible ahead of the main line, mainly across the north. The line \nis expected to reach RDU around 01-02z, FAY around 0130-0230z, and \nRWI around 0230-0330z. Brief gusty winds and small hail are possible \nwith any storms, but they are too isolated to warrant anything above \na PROB30 for thunder at the eastern sites. Any precipitation will \nmove east of central NC by 05z or 06z, with mostly clear skies and \nVFR then expected for the rest of the TAF period. Light winds from \nthe W overnight will become more WNW and increase from mid morning \ninto the afternoon on Friday, gusting up to 20-25 kts, then decrease \nafter sunset.\n\nOutlook: VFR and dry weather will prevail through Saturday night. \nRain will move in from the west Sunday afternoon/evening, continuing \nthrough Monday/Monday night, and could be moderate at times. Sub-VFR \nrestrictions are likely with the rain as well. The wind will be out \nof the south on Monday with gusts between 20-30 kt. VFR and dry \nweather should return on Tuesday.\n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...Green/LH \nAVIATION...Danco/Green\n"
+   "id": "b1a4799b-dd91-4787-b9e8-75d2542fc7bd",
+   "issued": "2026-12-12T00:00:00+00:00",
+   "text": "\n000\nFXUS62 KRAH 120000\nAFDRAH\n\nArea Forecast Discussion\nNational Weather Service Raleigh NC\n700 PM EST Fri Dec 11 2026\n\n.WHAT HAS CHANGED...\n\n* The probability of rainfall amounts greater than 1 inch on Sunday \n  through Monday have dropped some.\n\n&&\n\n.KEY MESSAGES...\nAs of 212 PM Friday...\n\n1) A pair of low pressure systems and their associated fronts will \nbring widespread rain, gusty winds, and the chance for a few strong \nthunderstorms from late Sunday through at least Monday. \n\n&&\n\n.DISCUSSION...\nAs of 212 PM Friday...\n\nKEY MESSAGE 1... A pair of low pressure systems and their associated \nfronts will bring widespread rain, gusty winds, and the chance for a \nfew strong thunderstorms from late Sunday through at least Monday. \n\nThe next chance for widespread rain will come from a pair of low \npressure systems moving across the eastern US. The first low will \nform in the south central US Sunday night and move to our northwest \nand through the Ohio River Valley through Monday. Global model \nguidance is coming into better agreement with a secondary low off \nthe NC coast on Monday afternoon and evening. There is still a high \namount of spread within the models in regards to this low, leading \nto some uncertainty in the timing and location of the heaviest \nrainfall. Regardless, it looks like light rain could start as early \nas Sunday afternoon before rainfall rates and intensity are \nmaximized very late Sunday night through Monday morning or \nafternoon. Some models are also suggesting that rain will last into \nTuesday morning as well. If rain does occur into the afternoon and \nevening on Monday, a conditional strong to severe thunderstorm \nthreat may occur. Model guidance is suggesting that there may only \nbe up to a few hundred J/kg of MUCAPE, but there should be adequate \nshear.\n\nRainfall amounts seem to have more spread now than seen in previous \nmodel runs, with some guidance suggesting a minimum of rain over \ncentral NC. This could be due to a minimum in forcing over central \nNC. The percent chance of over 1 inch of rain has come down from \nprevious runs of the LREF to about 60-75%. Additionally, the chance \nof at least 0.5 inches of rain is about 85-95%, down from about 99-\n100% in the 12Z 12/10 run.\n\nAfterwards, a cold front will pass through the region Tuesday \nafternoon or evening. The fropa is expected to be mainly dry, but \nthere could be a few light rain showers along the front. The region \nshould then return to a period of seasonably cool temperatures as \nhigh pressure builds back in.  \n\n&&\n\n.AVIATION /00Z SATURDAY THROUGH WEDNESDAY/...\nAs of 700 PM Friday... \n\n24 hour TAF period: There is high confidence in VFR conditions and \ndry weather through the period, as high pressure moves across the \narea. Wind gusts have ended with loss of daytime heating, and NW \nwinds will be less than 5 kts overnight into Saturday morning. Winds \nwill shift to a southerly direction on Saturday afternoon as the \nhigh moves to our east, remaining mainly less than 7 kts. Some high \nclouds will begin moving in from west to east by late afternoon.\n\nOutlook: Light rain could start in the west as soon as Sunday \nafternoon. Widespread rain and flight restrictions will then move \ninto the area from west to east on Sunday evening/night, continue \nMonday, and depart Monday evening and Tuesday. Strong thunderstorms \nas well as wind gusts up to 30 kt out of the southeast will be \npossible Monday. VFR and dry weather will return on Wednesday.\n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...LH \nAVIATION...Danco/Green\n"
   },
   "hwo": {
-   "id": "aba5d901-c381-4fe1-b541-4b96f18024ab",
-   "issued": "2026-12-10T11:42:00+00:00",
-   "text": "\n000\nFLUS42 KRAH 101142\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n642 AM EST Thu Dec 10 2026\n\nNCZ007>010-021>026-038>041-073>076-111145-\nPerson-Granville-Vance-Warren-Forsyth-Guilford-Alamance-Orange-\nDurham-Franklin-Davidson-Randolph-Chatham-Wake-Stanly-Montgomery-\nMoore-Lee-\n642 AM EST Thu Dec 10 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nShowers and isolated thunderstorms late this afternoon through \nevening will be capable of producing small hail mostly between pea-\nsized and one half inch. \n\n.DAYS TWO THROUGH SEVEN...Friday through Wednesday.\n\nThe probability for widespread hazardous weather is low.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n\nNCZ011-027-028-042-043-077-078-083>086-088-089-111145-\nHalifax-Nash-Edgecombe-Johnston-Wilson-Harnett-Wayne-Anson-Richmond-\nScotland-Hoke-Cumberland-Sampson-\n642 AM EST Thu Dec 10 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nNo hazardous weather is expected at this time.\n\n.DAYS TWO THROUGH SEVEN...Friday through Wednesday.\n\nThe probability for widespread hazardous weather is low.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n"
+   "id": "db249826-46eb-4654-bc8e-2bd8406169b8",
+   "issued": "2026-12-11T10:33:00+00:00",
+   "text": "\n000\nFLUS42 KRAH 111033\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n533 AM EST Fri Dec 11 2026\n\nNCZ007>011-021>028-038>043-073>078-083>086-088-089-121200-\nPerson-Granville-Vance-Warren-Halifax-Forsyth-Guilford-Alamance-\nOrange-Durham-Franklin-Nash-Edgecombe-Davidson-Randolph-Chatham-Wake-\nJohnston-Wilson-Stanly-Montgomery-Moore-Lee-Harnett-Wayne-Anson-\nRichmond-Scotland-Hoke-Cumberland-Sampson-\n533 AM EST Fri Dec 11 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nNo hazardous weather is expected at this time.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nThe probability for widespread hazardous weather is low.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n"
   },
   "twoat": {
    "text": "\u0001\n493 \nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams\n\n\u0003",
-   "fetched": "2026-12-11T02:43:00Z"
+   "fetched": "2026-12-12T02:34:20Z"
   }
  },
  "health": {
@@ -929,71 +1171,71 @@
    "message": "",
    "items": 0,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "nws_forecast": {
    "status": "ok",
    "message": "",
    "items": 6,
    "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "nws_products": {
    "status": "ok",
    "message": "",
    "items": 2,
    "events": 2,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "nhc_two": {
    "status": "ok",
    "message": "",
    "items": 1,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "usgs_gauges": {
    "status": "ok",
    "message": "",
    "items": 17,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "usdm": {
    "status": "ok",
    "message": "",
    "items": 6,
-   "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "events": 0,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "city_durham": {
    "status": "ok",
    "message": "",
-   "items": 16,
-   "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "items": 20,
+   "events": 4,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "federal_register": {
    "status": "ok",
    "message": "",
-   "items": 1,
-   "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "items": 3,
+   "events": 2,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "openfema": {
-   "status": "ok",
-   "message": "",
-   "items": 0,
+   "status": "error",
+   "message": "RetryError: HTTPSConnectionPool(host='www.fema.gov', port=443): Max retries exceeded with url: /api/open/v2/DisasterDeclarationsSummaries?%24filter=%28state+eq+%27NC%27+or+state+eq+%27VA%27+or+state+eq+%27SC%27+or+state+eq+%27TN%27+or+state+eq+%27GA%27%29+and+declarationDate+ge+%272026-11-12T00%3A00%3A00.000Z%27&%24orderby=declarationDate+desc&%24top=1000 (Caused by ResponseError('too many 503 error responses'))",
+   "items": null,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
+   "last_attempt": "2026-12-12T02:34:20Z",
    "last_success": "2026-12-11T02:43:00Z"
   },
   "airnow": {
@@ -1001,151 +1243,151 @@
    "message": "",
    "items": 4,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "ncga": {
    "status": "ok",
    "message": "",
    "items": 0,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "cdc_han": {
    "status": "ok",
    "message": "",
    "items": 10,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:cdc_phep_program": {
    "status": "ok",
    "message": "",
    "items": 62,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:cdc_rrf": {
    "status": "ok",
    "message": "",
    "items": 53,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:nc_phpr": {
    "status": "ok",
    "message": "",
    "items": 68,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:nc_measles": {
    "status": "ok",
    "message": "",
    "items": 109,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:nc_resp_dashboard": {
    "status": "ok",
    "message": "",
    "items": 148,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:nc_resp_detail": {
    "status": "ok",
    "message": "",
    "items": 120,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:fluview": {
    "status": "ok",
    "message": "",
-   "items": 500,
-   "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "items": 498,
+   "events": 1,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:beacon_us": {
    "status": "ok",
    "message": "",
-   "items": 75,
-   "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "items": 53,
+   "events": 0,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:ncagr_hpai": {
    "status": "ok",
    "message": "",
    "items": 76,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:ncdhhs_press": {
    "status": "ok",
    "message": "",
    "items": 59,
-   "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "events": 0,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:ncdeq_press": {
    "status": "ok",
    "message": "",
-   "items": 59,
-   "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "items": 61,
+   "events": 1,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:ncdrought": {
    "status": "ok",
    "message": "",
    "items": 134,
-   "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "events": 0,
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:ncagr_press": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:ncfs_fire_danger": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:nc_daq_forecast": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:aspr_newsroom": {
    "status": "error",
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aspr.gov/news-updates/newsroom",
    "items": null,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
+   "last_attempt": "2026-12-12T02:34:20Z",
    "last_success": "2026-12-03T11:42:35Z"
   },
   "page:durham_county_news": {
@@ -1153,16 +1395,16 @@
    "message": "",
    "items": 85,
    "events": 1,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   },
   "page:duke_health_news": {
    "status": "ok",
    "message": "",
    "items": 61,
    "events": 0,
-   "last_attempt": "2026-12-11T02:43:00Z",
-   "last_success": "2026-12-11T02:43:00Z"
+   "last_attempt": "2026-12-12T02:34:20Z",
+   "last_success": "2026-12-12T02:34:20Z"
   }
  }
 }
