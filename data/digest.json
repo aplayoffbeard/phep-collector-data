@@ -1,9 +1,255 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T06:46:23Z",
+ "generated_at": "2026-12-16T04:23:45Z",
  "window_hours": 72,
  "notes": "events: changes detected by the collector in the last window_hours, newest first. Filter by detected_at against the scan's own lookback window. active: current state of each tracked condition. context: latest NWS text products for interpretation. health: per-source status; anything not ok is a GAP.",
  "events": [
+  {
+   "detail": {
+    "area": "Durham, NC; Granville, NC; Wake, NC",
+    "certainty": "Observed",
+    "description": "At 514 PM EST, a severe thunderstorm was located 5 miles south of Butner, or 6 miles southwest of Creedmoor, moving northeast at 30 mph. HAZARD...60 mph wind gusts. SOURCE...Radar indicated. IMPACT...Expect damage to roofs, siding, and trees. Locations impacted include... Creedmoor, Butner, Falls Lake, Falls Lake State Rec Area, Rollingview Marina and Gorman.",
+    "ends": "2026-12-15T17:30:00-05:00",
+    "event": "Severe Thunderstorm Warning",
+    "expires": "2026-12-15T17:30:00-05:00",
+    "headline": "Severe Thunderstorm Warning issued December 15 at 5:14PM EST until December 15 at 5:30PM EST by NWS Raleigh NC",
+    "instruction": "Seek shelter inside a well-built structure and stay away from windows. This storm is capable of producing damaging winds. Tornadoes can develop quickly from severe thunderstorms. Seek shelter immediately in an interior room on the lowest floor of a well-built structure.",
+    "message_type": "Update",
+    "nws_id": "urn:oid:2.49.0.1.840.0.2fbbe9ac36e8b6b1c825693121b36f80544024ba.001.1",
+    "onset": "2026-12-15T17:14:00-05:00",
+    "sender": "NWS Raleigh NC",
+    "sent": "2026-12-15T17:14:00-05:00",
+    "severity": "Severe",
+    "urgency": "Immediate"
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "nws_alerts:4c3091b5043b",
+   "issued_at": "2026-12-15T17:14:00-05:00",
+   "key": "KRAH.SV.W.0307",
+   "kind": "occurred",
+   "priority": 1,
+   "priority_label": "urgent",
+   "rule": null,
+   "section": "HAZARD",
+   "source": "nws_alerts",
+   "title": "Severe Thunderstorm Warning (issued and ended between runs): Severe Thunderstorm Warning issued December 15 at 5:14PM EST until December 15 at 5:30PM EST by NWS Raleigh NC",
+   "url": "https://forecast.weather.gov/zipcity.php?inputstring=27701"
+  },
+  {
+   "detail": {
+    "added_count": 1,
+    "added_lines": [
+     "Board of County Commissioners Regular Session Highlights from Decembe..."
+    ],
+    "category": "local",
+    "removed_count": 1
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "page:durham_county_news:7e9d0eadced7",
+   "issued_at": null,
+   "key": "durham_county_news",
+   "kind": "page_changed",
+   "priority": 2,
+   "priority_label": "notable",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:durham_county_news",
+   "title": "Durham County news: 1 new line(s) on page",
+   "url": "https://dconc.gov/county-departments/departments-a-e/county-manager/news-releases"
+  },
+  {
+   "detail": {
+    "area": "Alamance; Orange",
+    "certainty": "Observed",
+    "description": "At 116 PM EST, Doppler radar was tracking a shower 5 miles south of Graham, moving northeast at 45 mph. HAZARD...Wind gusts up to 40 mph. SOURCE...Radar indicated. IMPACT...Gusty winds could produce tree damage and blow around unsecured objects. Locations impacted include... Graham, Hillsborough, Mebane, Haw River, Swepsonville, Efland, Carr, Schley and Saxapahaw.",
+    "ends": null,
+    "event": "Special Weather Statement",
+    "expires": "2026-12-15T14:00:00-05:00",
+    "headline": "Special Weather Statement issued December 15 at 1:16PM EST by NWS Raleigh NC",
+    "instruction": "Monitor the weather situation closely and be alert for threatening weather conditions.",
+    "message_type": "Alert",
+    "nws_id": "urn:oid:2.49.0.1.840.0.302e0c925844825a493e74e95a243c4f4af63c69.001.1",
+    "onset": "2026-12-15T13:16:00-05:00",
+    "sender": "NWS Raleigh NC",
+    "sent": "2026-12-15T13:16:00-05:00",
+    "severity": "Moderate",
+    "urgency": "Expected"
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "nws_alerts:f4267fa06cad",
+   "issued_at": "2026-12-15T13:16:00-05:00",
+   "key": "Special Weather Statement|2026-12-15T13:16:00-05:00",
+   "kind": "occurred",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "HAZARD",
+   "source": "nws_alerts",
+   "title": "Special Weather Statement (issued and ended between runs): Special Weather Statement issued December 15 at 1:16PM EST by NWS Raleigh NC",
+   "url": "https://forecast.weather.gov/zipcity.php?inputstring=27701"
+  },
+  {
+   "detail": {
+    "id": "7bdabf26-0cdb-481e-8c30-65127ccaff92"
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "nws_products:b051b1490309",
+   "issued_at": "2026-12-15T23:34:00+00:00",
+   "key": "AFD",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New AFD from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
+  },
+  {
+   "detail": {
+    "id": "ab70bcb1-a625-4452-8bc5-01d7ac5f7837"
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "nws_products:2945278593ac",
+   "issued_at": "2026-12-15T08:56:00+00:00",
+   "key": "HWO",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New HWO from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
+  },
+  {
+   "detail": {
+    "query": "public health",
+    "session": "2025"
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "ncga:e0436b9b4126",
+   "issued_at": "2026-12-15",
+   "key": "ocd-bill/2f2a79af-ea81-4e0c-99f9-dfaed28d95ce:2026-12-15|Failed to Override Veto",
+   "kind": "new_item",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "ncga",
+   "title": "SB 50: Freedom to Carry NC. - Failed to Override Veto",
+   "url": "https://openstates.org/nc/bills/2025/SB50/"
+  },
+  {
+   "detail": {
+    "query": "public health",
+    "session": "2025"
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "ncga:dd8492a47691",
+   "issued_at": "2026-07-30",
+   "key": "ocd-bill/8af0f95a-c1ee-4800-8871-40a7ac956995:2026-07-30|Conf Com Reported",
+   "kind": "new_item",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "ncga",
+   "title": "HB 328: Regulate Hemp-Derived Consumables. - Conf Com Reported",
+   "url": "https://openstates.org/nc/bills/2025/HB328/"
+  },
+  {
+   "detail": {
+    "added_count": 25,
+    "added_lines": [
+     "We value your privacy",
+     "BEACON uses Leadfeeder to understand how visitors use our website. Leadfeeder\u2019s tracking technology processes visitors\u2019 IP addresses and session information and may match an IP address with information about a known company, such as its name or industry. BEACON also uses Google Analytics to gain insight on the number of visitors to our site. Google Analytics does not share your IP address or other identifiable information with BEACON.",
+     "Click on Do Not Share My Personal Information to opt-out. See our Terms of Use for additional information.",
+     "Do Not Share My Personal Information",
+     "Wild bird, live-bird market and backyard flock detections of avian influenza (H5) in Los Angeles County, USA",
+     "TUE 15 DEC 2026",
+     "Avian influenza, USA (70 reports)",
+     "HPAI (H5) detected in poultry and backyard flocks across multiple US states during fall migration",
+     "MON 14 DEC 2026",
+     "Two outbreaks with 11 cases and 10 hospitalizations from flea-borne typhus in Watts and Vernon Central, Los Angeles County, USA",
+     "Flea-borne typhus, USA (5 reports)",
+     "First measles-associated death in decades reported in Ohio, USA",
+     "Measles, USA (90 reports)",
+     "14 Dec 2026 \u2013 New World screwworm USA outbreak accelerates, with 248 cases in domestic animals and wildlife across Arizona, New Mexico, and Texas and a new infested zone in South Texas",
+     "New World screwworm (Cochliomyia hominivorax), USA (28 reports)",
+     "Measles, USA: Wisconsin is now state with the most cases; US CDC updates measles death definition and recommends early MMR for certain children",
+     "SAT 12 DEC 2026",
+     "Suspected HPAI in more than 100 dead geese in Burleigh County, North Dakota, USA amid statewide wild bird die-offs",
+     "First detections of chronic wasting disease in deer in Chippewa and Todd Counties, Minnesota, USA",
+     "FRI 11 DEC 2026",
+     "Chronic wasting disease, USA (13 reports)",
+     "Sea lion pup decline and expected stranding surge in California, USA, due to El Ni\u00f1o-associated marine heatwave",
+     "El Ni\u00f1o-associated wildlife mortality, global (5 reports)",
+     "First detections of chronic wasting disease in two new counties in Arkansas, USA",
+     "THU 10 DEC 2026"
+    ],
+    "category": "surveillance",
+    "removed_count": 0
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "page:beacon_us:efe8533dfd91",
+   "issued_at": null,
+   "key": "beacon_us",
+   "kind": "page_changed",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:beacon_us",
+   "title": "BEACON US outbreak reports: 25 new line(s) on page",
+   "url": "https://beaconbio.org/en?search=&locations=8c348b43-d00a-48b6-90e6-01254a59d109"
+  },
+  {
+   "detail": {
+    "added_count": 3,
+    "added_lines": [
+     "NCDHHS Highlights Radon Resources Ahead of Radon Action Month, Invites Residents to Share Their Radon Story",
+     "Tuesday, December 15, 2026",
+     "PRESS RELEASE \u2014 Ahead of Radon Action Month in January, the North Carolina Department of Health and Human Services is sharing toolkits, data and resources on radon levels across the state. The NCDHHS Radon Program is also encouraging residents to share their personal radon stories to help raise awareness about the importance of radon testing."
+    ],
+    "category": "news",
+    "removed_count": 3
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "page:ncdhhs_press:e414ef98293f",
+   "issued_at": null,
+   "key": "ncdhhs_press",
+   "kind": "page_changed",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:ncdhhs_press",
+   "title": "NCDHHS press releases: 3 new line(s) on page",
+   "url": "https://www.ncdhhs.gov/news/press-releases"
+  },
+  {
+   "detail": {
+    "added_count": 1,
+    "added_lines": [
+     "DEQ activates emergency coastal permit to expedite storm recovery in eight oceanfront counties"
+    ],
+    "category": "news",
+    "removed_count": 1
+   },
+   "detected_at": "2026-12-16T04:23:45Z",
+   "id": "page:ncdeq_press:38639b646649",
+   "issued_at": null,
+   "key": "ncdeq_press",
+   "kind": "page_changed",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CANDIDATE",
+   "source": "page:ncdeq_press",
+   "title": "NC DEQ press releases: 1 new line(s) on page",
+   "url": "https://www.deq.nc.gov/news/press-release"
+  },
   {
    "detail": {
     "crossed": true,
@@ -280,128 +526,6 @@
    "source": "page:beacon_us",
    "title": "BEACON US outbreak reports: 3 new line(s) on page",
    "url": "https://beaconbio.org/en?search=&locations=8c348b43-d00a-48b6-90e6-01254a59d109"
-  },
-  {
-   "detail": {
-    "id": "ee72f214-d580-4bf0-a1f6-110a131b9ed1"
-   },
-   "detected_at": "2026-12-13T01:15:41Z",
-   "id": "nws_products:9a174cbdead3",
-   "issued_at": "2026-12-13T00:05:00+00:00",
-   "key": "AFD",
-   "kind": "new_product",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CONTEXT",
-   "source": "nws_products",
-   "title": "New AFD from NWS RAH",
-   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
-  },
-  {
-   "detail": {
-    "id": "f01779b5-4cb4-4fab-bc6c-c7c1affcc8c2"
-   },
-   "detected_at": "2026-12-13T01:15:41Z",
-   "id": "nws_products:e3585704e9c2",
-   "issued_at": "2026-12-12T09:00:00+00:00",
-   "key": "HWO",
-   "kind": "new_product",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CONTEXT",
-   "source": "nws_products",
-   "title": "New HWO from NWS RAH",
-   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
-  },
-  {
-   "detail": {
-    "description": "On December 11, the Durham Police Department\u2019s Homicide/Violent Crimes Unit, Special Operations Unit, and the Selective Enforcement Team (SET) executed a vehicle take down on Jeremiah Royster-Lynch, 23, of Durham.",
-    "guid": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4357/639326736920000000",
-    "link": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4357",
-    "published": "2026-12-12T17:01:32Z",
-    "title": "Durham Police Arrest Individual on Multiple Weapons Charges"
-   },
-   "detected_at": "2026-12-13T01:15:41Z",
-   "id": "city_durham:bdc2b23bb85e",
-   "issued_at": "2026-12-12T17:01:32Z",
-   "key": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4357/639326736920000000",
-   "kind": "new_item",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CANDIDATE",
-   "source": "city_durham",
-   "title": "Durham Police Arrest Individual on Multiple Weapons Charges",
-   "url": "https://www.durhamnc.gov/CivicAlerts.aspx?aid=4357"
-  },
-  {
-   "detail": {
-    "abstract": "The Centers for Disease Control and Prevention (CDC), a component of the Department of Health and Human Services (HHS), announces it is issuing an Order under Sections 362 and 365 of the Public Health Service Act, and associated implementing regulations, continuing the suspension of the right to introduce certain persons from countries where an outbreak of a quarantinable communicable disease exists. This Order was issued on December 10 and shall remain in effect through 4:59 p.m. Eastern Standard Time (EST) on Saturday, January 9, 2026. This Order may be amended or rescinded prior to that time at the discretion of the Director.",
-    "action": "Notice with comment period.",
-    "agencies": "Health and Human Services Department, Centers for Disease Control and Prevention",
-    "comments_close_on": null,
-    "effective_on": "2026-12-10",
-    "search": "cdc_rules_and_meetings",
-    "type": "Notice"
-   },
-   "detected_at": "2026-12-13T01:15:41Z",
-   "id": "federal_register:b9dbfcf099ff",
-   "issued_at": "2026-12-14",
-   "key": "2026-25288",
-   "kind": "new_item",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CANDIDATE",
-   "source": "federal_register",
-   "title": "Notice: Order Under Sections 362 and 365 of the Public Health Service Act Continuing the Suspension of the Right To Introduce Certain Persons From Countries Where a Quarantinable Communicable Disease Exists (Health and Human Services Department, Centers for Disease Control and Prevention)",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25288/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the"
-  },
-  {
-   "detail": {
-    "added_count": 23,
-    "added_lines": [
-     "Suspected avian influenza in more than 100 dead geese in Burleigh County, North Dakota, USA amid statewide wild bird die-offs",
-     "SAT 12 DEC 2026",
-     "Avian influenza, USA (68 reports)",
-     "First detections of chronic wasting disease in deer in Chippewa and Todd Counties, Minnesota, USA",
-     "FRI 11 DEC 2026",
-     "Chronic wasting disease, USA (13 reports)",
-     "Sea lion pup decline and expected stranding surge in California, USA, due to El Ni\u00f1o-associated marine heatwave",
-     "El Ni\u00f1o-associated wildlife mortality, global (5 reports)",
-     "First detections of chronic wasting disease in two new counties in Arkansas, USA",
-     "THU 10 DEC 2026",
-     "Human cases of avian influenza A(H5N1) in dairy workers in Washington and Oregon, USA",
-     "SUN 06 DEC 2026",
-     "Infant death from congenital measles in DeKalb County, Indiana, USA, amid rising national transmission",
-     "SAT 05 DEC 2026",
-     "Measles, USA (88 reports)",
-     "Alpha-gal syndrome in Central Missouri, USA: Fatal delayed anaphylaxis in undiagnosed adult; second documented death in USA",
-     "Alpha-gal syndrome, USA (4 reports)",
-     "Second measles-associated death reported in an unvaccinated child in New York, USA",
-     "FRI 04 DEC 2026",
-     "Chronic wasting disease continues to spread, including a new elk hunt area in Wyoming and the first farmed-cervid case in Roscommon County, Michigan, USA",
-     "Results of the preliminary assessment of air, soil, dust, and surface sampling following the IAAP lead azide detonation in Iowa, USA",
-     "THU 03 DEC 2026",
-     "Lead poisoning, USA (2 reports)"
-    ],
-    "category": "surveillance",
-    "removed_count": 0
-   },
-   "detected_at": "2026-12-13T01:15:41Z",
-   "id": "page:beacon_us:c5e8ac8d1af4",
-   "issued_at": null,
-   "key": "beacon_us",
-   "kind": "page_changed",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CANDIDATE",
-   "source": "page:beacon_us",
-   "title": "BEACON US outbreak reports: 23 new line(s) on page",
-   "url": "https://beaconbio.org/en?search=&locations=8c348b43-d00a-48b6-90e6-01254a59d109"
   }
  ],
  "active": {
@@ -409,12 +533,11 @@
   "forecast_rules": {
    "hard_freeze": {
     "crossed": true,
-    "worst": 24.0,
+    "worst": 23.0,
     "unit": "f",
     "worst_time": "2026-12-17T00:00:00Z",
     "dates": [
      "2026-12-16",
-     "2026-12-18",
      "2026-12-19"
     ],
     "threshold": 25.0,
@@ -424,16 +547,16 @@
    },
    "freezing_night": {
     "crossed": true,
-    "worst": 24.0,
+    "worst": 23.0,
     "unit": "f",
     "worst_time": "2026-12-17T00:00:00Z",
     "dates": [
-     "2026-12-15",
      "2026-12-16",
      "2026-12-17",
      "2026-12-18",
      "2026-12-19",
-     "2026-12-20"
+     "2026-12-20",
+     "2026-12-21"
     ],
     "threshold": 32.0,
     "op": "le",
@@ -464,9 +587,9 @@
    },
    "damaging_wind": {
     "crossed": false,
-    "worst": 21.9,
+    "worst": 20.7,
     "unit": "mph",
-    "worst_time": "2026-12-15T20:00:00Z",
+    "worst_time": "2026-12-16T02:00:00Z",
     "dates": [],
     "threshold": 45.0,
     "op": "ge",
@@ -475,9 +598,9 @@
    },
    "heavy_rain_72h": {
     "crossed": false,
-    "worst": 0.25,
+    "worst": 0.0,
     "unit": "in",
-    "worst_time": "2026-12-15T06:00:00Z",
+    "worst_time": null,
     "dates": [],
     "threshold": 2.0,
     "op": "ge",
@@ -489,9 +612,9 @@
    {
     "site": "USGS-0209741090",
     "name": "CROOKED CREEK AT SCOTT KING ROAD NEAR BLANDS, NC",
-    "stage_ft": 2.27,
-    "time": "2026-12-15T06:35:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.38,
+    "time": "2026-12-16T04:10:00+00:00",
+    "rise_ft": 0.11,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -501,9 +624,9 @@
    {
     "site": "USGS-0208675010",
     "name": "ELLERBE CREEK AT CLUB BOULEVARD AT DURHAM, NC",
-    "stage_ft": 1.44,
-    "time": "2026-12-15T06:35:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 1.6,
+    "time": "2026-12-16T04:15:00+00:00",
+    "rise_ft": 0.16,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -513,9 +636,9 @@
    {
     "site": "USGS-02086849",
     "name": "ELLERBE CREEK NEAR GORMAN, NC",
-    "stage_ft": 2.08,
-    "time": "2026-12-15T06:00:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.95,
+    "time": "2026-12-16T04:00:00+00:00",
+    "rise_ft": 0.87,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -525,8 +648,8 @@
    {
     "site": "USGS-02085039",
     "name": "ENO RIVER AT COLE MILL RD NR HUCKLEBERRY SPRING",
-    "stage_ft": 2.96,
-    "time": "2026-12-15T06:35:00+00:00",
+    "stage_ft": 2.8,
+    "time": "2026-12-16T04:15:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -537,9 +660,9 @@
    {
     "site": "USGS-02085070",
     "name": "ENO RIVER NEAR DURHAM, NC",
-    "stage_ft": 2.88,
-    "time": "2026-12-15T06:35:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 3.12,
+    "time": "2026-12-16T04:05:00+00:00",
+    "rise_ft": 0.24,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -549,8 +672,8 @@
    {
     "site": "USGS-02085500",
     "name": "FLAT RIVER AT BAHAMA, NC",
-    "stage_ft": 2.1,
-    "time": "2026-12-15T05:45:00+00:00",
+    "stage_ft": 1.87,
+    "time": "2026-12-16T03:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -561,8 +684,8 @@
    {
     "site": "USGS-02086500",
     "name": "FLAT RIVER AT DAM NEAR BAHAMA, NC",
-    "stage_ft": 1.55,
-    "time": "2026-12-15T05:45:00+00:00",
+    "stage_ft": 1.54,
+    "time": "2026-12-16T03:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -573,9 +696,9 @@
    {
     "site": "USGS-02086799",
     "name": "GOOSE CREEK AT CAMDEN AVENUE AT DURHAM, NC",
-    "stage_ft": 2.03,
-    "time": "2026-12-15T05:30:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.25,
+    "time": "2026-12-16T03:30:00+00:00",
+    "rise_ft": 0.22,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -585,9 +708,9 @@
    {
     "site": "USGS-0208700550",
     "name": "LITTLE LICK CREEK AT NC HWY 98 AT OAK GROVE, NC",
-    "stage_ft": 2.7,
-    "time": "2026-12-15T06:35:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.77,
+    "time": "2026-12-16T04:15:00+00:00",
+    "rise_ft": 0.07,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -597,9 +720,9 @@
    {
     "site": "USGS-0208524975",
     "name": "LITTLE R BL LITTLE R TRIB AT FAIRNTOSH, NC",
-    "stage_ft": 2.7,
-    "time": "2026-12-15T05:45:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.77,
+    "time": "2026-12-16T03:45:00+00:00",
+    "rise_ft": 0.07,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -609,9 +732,9 @@
    {
     "site": "USGS-0208521324",
     "name": "LITTLE RIVER AT SR1461 NEAR ORANGE FACTORY, NC",
-    "stage_ft": 1.23,
-    "time": "2026-12-15T06:15:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 1.4,
+    "time": "2026-12-16T03:15:00+00:00",
+    "rise_ft": 0.17,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -621,9 +744,9 @@
    {
     "site": "USGS-02097314",
     "name": "NEW HOPE CREEK NEAR BLANDS, NC",
-    "stage_ft": 6.59,
-    "time": "2026-12-15T05:30:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 6.99,
+    "time": "2026-12-16T03:30:00+00:00",
+    "rise_ft": 0.4,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -633,8 +756,8 @@
    {
     "site": "USGS-0209741955",
     "name": "NORTHEAST CREEK AT SR1100 NR GENLEE, NC",
-    "stage_ft": 8.39,
-    "time": "2026-12-15T05:45:00+00:00",
+    "stage_ft": 7.05,
+    "time": "2026-12-16T03:45:00+00:00",
     "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
@@ -645,9 +768,9 @@
    {
     "site": "USGS-0209741387",
     "name": "NORTHEAST CREEK TRIB AT SR1182 NR LOWES GROVE, NC",
-    "stage_ft": 3.57,
-    "time": "2026-12-15T05:45:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 3.58,
+    "time": "2026-12-16T03:45:00+00:00",
+    "rise_ft": 0.01,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -657,9 +780,9 @@
    {
     "site": "USGS-0209722970",
     "name": "SANDY CREEK AT CORNWALLIS RD NEAR DURHAM, NC",
-    "stage_ft": 2.52,
-    "time": "2026-12-15T05:45:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 2.83,
+    "time": "2026-12-16T03:45:00+00:00",
+    "rise_ft": 0.31,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -669,9 +792,9 @@
    {
     "site": "USGS-02097280",
     "name": "THIRD FORK CR AT WOODCROFT PARKWAY NR BLANDS, NC",
-    "stage_ft": 1.98,
-    "time": "2026-12-15T06:00:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 4.02,
+    "time": "2026-12-16T04:00:00+00:00",
+    "rise_ft": 2.04,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -681,9 +804,9 @@
    {
     "site": "USGS-0209725960",
     "name": "THIRD FORK CREEK AT M.L. KING PARKWAY AT DURHAM,NC",
-    "stage_ft": 1.0,
-    "time": "2026-12-15T06:35:00+00:00",
-    "rise_ft": 0.0,
+    "stage_ft": 1.53,
+    "time": "2026-12-16T04:05:00+00:00",
+    "rise_ft": 0.53,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -775,7 +898,18 @@
     "date": "2026-12-17",
     "category": 1,
     "category_name": "Good",
-    "aqi": 34,
+    "aqi": 42,
+    "pollutant": "PM2.5",
+    "area": "Durham County",
+    "agency": "North Carolina DEQ - Division of Air Quality",
+    "action_day": "false",
+    "discussion": ""
+   },
+   {
+    "date": "2026-12-18",
+    "category": 1,
+    "category_name": "Good",
+    "aqi": 48,
     "pollutant": "PM2.5",
     "area": "Durham County",
     "agency": "North Carolina DEQ - Division of Air Quality",
@@ -813,18 +947,18 @@
  },
  "context": {
   "afd": {
-   "id": "e1a7969d-8aac-4f1a-b926-7c38b4155261",
-   "issued": "2026-12-15T05:41:00+00:00",
-   "text": "\n000\nFXUS62 KRAH 150541\nAFDRAH\n\nArea Forecast Discussion \nNational Weather Service Raleigh NC \n1240 AM EST Tue Dec 15 2026\n\n.WHAT HAS CHANGED...\n\n* No major changes\n\n&&\n\n.KEY MESSAGES...\nAs of 200 PM Monday...\n\n1) Rain will taper off over the next few hours, with a few periods \nof light rain/drizzle possible overnight. \n\n2) A cold front moving across North Carolina will bring another \nround of rain on Tuesday.\n\n&&\n\n.DISCUSSION...\nAs of 200 PM Monday...\n\nKEY MESSAGE 1... Rain will taper off over the next few hours, with a \nfew periods of light rain/drizzle possible overnight. \n\nAs of 1PM, much of central NC has received between 0.75-1.5 inches \nof rain in the past 24 hours, with a relative minimum between 0.5-\n0.75 in the Coastal Plain and higher amounts near the coast and in \nthe mountains. The area of rain has been becoming lighter in nature \nand is currently located generally east of the US-1 corridor. Over \nthe next few hours it will continue to taper off as it shifts \nfurther east. Additional rainfall totals up to around 0.25 inches \ncan be expected through 5PM when the rain is expected to be mostly \neast of central NC. Wind gusts have also started relaxing as the \nrainfall rates die down.\n\nAs a cold front approaches from the west and we remain in the warm \nsector, a few waves of shortwave trough energy should move over the \nregion tonight. This will allow for a few periods of light rain \nand/or drizzle, especially starting late this evening in the eastern \nPiedmont, Sandhills, and Coastal Plain. Rainfall totals overnight \nwill be low, with just a few hundredths to potentially a tenth \nexpected. Temperatures tonight should remain much above normal, with \nlows expected to remain in the upper 50s to low 60s. \n\nKEY MESSAGE 2... A cold front moving across North Carolina will \nbring another round of rain on Tuesday.\n\nKM2: The strongest low pressure center across the eastern United \nStates is currently over Kentucky. While that low will move into \neastern Canada by Tuesday morning, another low pressure will develop \nalong the trailing cold front over the North Carolina mountains, and \nthis low and renewed cold front will sweep across the state \ntomorrow. While the chance for rain should briefly drop off to the \neast of US-1 Tuesday morning, rain should fill in across eastern \nlocations in the afternoon. Even though the forecast calls for \nanywhere between a 50-80% chance of rain Tuesday, rainfall amounts \nare not expected to be any higher than a third of an inch. Warm air \naloft should minimize the chance for any thunderstorms. Although the \nchance of rain could continue after sunset, all rain should come to \nan end by midnight. With this forecast, did increase the wind gusts \nfor Tuesday afternoon/evening in advance of the cold front, with \nvalues as high as 30 mph across southeastern counties.\n\n&&\n\n.AVIATION /06Z TUESDAY THROUGH SATURDAY/... \nAs of 1240 AM Tuesday... \n\nWidespread low stratus will continue to bring sub-VFR ceilings \nthrough the end of the TAF period. Cigs will lower to IFR with vsbys \nmainly holding at VFR to MVFR with some periods of light showers. \n\nWestern areas will hold with low stratus (IFR) through late morning \nand early afternoon, while the eastern TAF sites should improve to \nMVFR in the late morning and early afternoon. \n\nAhead of a cold front, a line of showers and isolated thunderstorms \nis then expected to develop and cross INT/GSO in the early to mid \nafternoon, reaching the eastern TAF sites from mid afternoon into \nearly evening. Some brief heavy rain and strong gusty winds 35-40kt \nwill be possible with the line. \n\nA cold front will then approach from the west and begin crossing the \nTriad around sunset, bringing an end to shower chances. Even outside \nof any showers/storms, SW winds ahead of the front will gust up to \n20-25 kts, turning to a NW direction behind the front.\n\nOutlook: Dry weather and VFR conditions will return after the cold \nfrontal passage late Tuesday. Gusty winds will also be favored \nTuesday PM into Wednesday from the NW. Conditions should mainly stay \nVFR through Saturday.\n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...LH/Green \nAVIATION...Badgett/Danco\n"
+   "id": "7bdabf26-0cdb-481e-8c30-65127ccaff92",
+   "issued": "2026-12-15T23:34:00+00:00",
+   "text": "\n000\nFXUS62 KRAH 152334\nAFDRAH\n\nArea Forecast Discussion \nNational Weather Service Raleigh NC \n634 PM EST Tue Dec 15 2026\n\n.WHAT HAS CHANGED...\n\n* Precipitation coverage Saturday night has decreased slightly.\n\n&&\n\n.KEY MESSAGES...\nAs of 200 PM Tuesday...\n\n1) Ahead of a cold frontal passage this evening, a line of showers \nand thunderstorms will continue moving through the region. Strong to \nsevere winds and an isolated tornado remain possible. \n\n2) Wednesday night should be the coldest night of the season so far.\n\n3) Low pressure developing off the southeastern coast could deliver \na glancing blow of precipitation Saturday night and Sunday morning.\n\n&&\n\n.DISCUSSION...\nAs of 200 PM Tuesday...\n\nKEY MESSAGE 1... Ahead of a cold frontal passage this evening, a \nline of showers and thunderstorms will continue moving through the \nregion. Strong to severe winds and an isolated tornado remain \npossible.\n\nCurrently, A line of showers is moving east through the western \nPiedmont ahead of a cold front which appears to be hung up in the \nmountains. As of 2 PM, there has not been any reported lightning \nwith any cells yet, however a few cells have been growing close to \nthe height where it is possible. Current SPC mesoanalysis is showing \nless than 500 J/kg of MUCAPE, however expect the line to continue to \nstrengthen this afternoon as it taps into MUCAPE values forecast to \nstrengthen to above 500 J/kg. This will also combined with a \nstrengthening jet from the US-1 corridor and east this afternoon, \nwhich will increase wind shear values. Hi-res CAM forecast \nhodographs look to be mainly straight which signifies a majority \nwind threat this afternoon, however there is some hint of low level \ncurvature strengthening late afternoon if winds back to more \nsoutherly/southeasterly ahead of the front. If this occurs, it would \nallow for some rotation and perhaps a short-lived, weak tornado. The \nfavored location for this would be in the northern Coastal Plain and \nfar northeastern Piedmont. Any storms are expected to move out of \nthe area by about 8pm tonight.\n\nThe cold front will start to move through this evening and into \ntonight. This could bring a few additional light showers to the \nregion, especially north. The front will also usher in cold, dry \nair, allowing lows tonight to drop into the 30s. The best chance for \nlows at or below freezing will be in the Triad.\n\n\n\nKEY MESSAGE 2... Wednesday night should be the coldest night of the \nseason so far.\n\nBehind today's cold front, high pressure will build across the \nsoutheastern United States. By Thursday morning, the high should be \ncentered over southeastern Virginia or northeastern North Carolina. \nThe proximity of the high to central North Carolina should allow for \ncalm winds and skies will be clear. These two factors will combine \nto allow for excellent radiational cooling, and lows are expected to \nbe the coldest they have been so far this season. Temperatures will \nlikely fall into the lower 20s and the coldest locations will drop \ninto the upper teens. Lows have not been this cold since February \nthis year. Some wind and cloud cover Thursday night should prevent \ntemperatures from falling as low, although temperatures will be \nbelow normal Wednesday through Sunday.\n\n\n\nKEY MESSAGE 3... Low pressure developing off the southeastern coast \ncould deliver a glancing blow of precipitation Saturday night and \nSunday morning.\n\nAlthough models are in decent agreement that a system will develop \neast of Florida over the Atlantic Ocean Saturday and Saturday night, \nthere is a bit of disagreement as to how far to the northwest \nprecipitation will spread. The current forecast brings the \nnorthwestern edge of precipitation just to the southeast of the \nforecast area. With temperatures expected to fall into the 20s \nSaturday night, precipitation type will be a concern if \nprecipitation falls any farther to the northwest. However, there are \nstill several days for the specifics to be ironed out with this \nsystem.\n\n&&\n\n.AVIATION /00Z WEDNESDAY THROUGH SUNDAY/...\nAs of 630 PM Tuesday...\n\n24 hour TAF period: The pre-frontal line of showers has moved east \nof KRDU, however some MVFR cigs remain and may stick around for \nanother hour or two. There could still be a shower or two at KFAY \nand KRWI in the next couple of hours, with perhaps a brief drop to \nMVFR if a shower does occur at the terminals. Otherwise, largely VFR \nconditions are expected. Southerly to swly winds ahead of the front \nmay be intermittently gusty as the front approaches, with a shift to \nmore wly to wnwly and gusty (~18-25 kts) for a few/several hours in \nits wake. Gusts may abate during the early morning hours Wed (08Z-\n14Z), before picking up again through early-mid afternoon Wed. \nHighest gusts on Wed expected at KRWI.\n\nOutlook: VFR conditions are expected to prevail through much, if not \nall, of the extended period. Some light rain on Thursday and \nSaturday may be possible and could create brief restrictions. \n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...LH/Green \nAVIATION...10/LH\n"
   },
   "hwo": {
-   "id": "8a01a2ae-db31-4efb-ad43-3342a2074727",
-   "issued": "2026-12-14T18:26:00+00:00",
-   "text": "\n000\nFLUS42 KRAH 141826\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n126 PM EST Mon Dec 14 2026\n\nNCZ007>011-021>028-038>043-073>078-083>086-088-089-151200-\nPerson-Granville-Vance-Warren-Halifax-Forsyth-Guilford-Alamance-\nOrange-Durham-Franklin-Nash-Edgecombe-Davidson-Randolph-Chatham-Wake-\nJohnston-Wilson-Stanly-Montgomery-Moore-Lee-Harnett-Wayne-Anson-\nRichmond-Scotland-Hoke-Cumberland-Sampson-\n126 PM EST Mon Dec 14 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...This afternoon and tonight.\n\nNo hazardous weather is expected at this time.\n\n.DAYS TWO THROUGH SEVEN...Tuesday through Sunday.\n\nNo hazardous weather is expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n"
+   "id": "ab70bcb1-a625-4452-8bc5-01d7ac5f7837",
+   "issued": "2026-12-15T08:56:00+00:00",
+   "text": "\n000\nFLUS42 KRAH 150856\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n356 AM EST Tue Dec 15 2026\n\nNCZ007>011-021>028-038>043-073>078-083>086-088-089-160900-\nPerson-Granville-Vance-Warren-Halifax-Forsyth-Guilford-Alamance-\nOrange-Durham-Franklin-Nash-Edgecombe-Davidson-Randolph-Chatham-Wake-\nJohnston-Wilson-Stanly-Montgomery-Moore-Lee-Harnett-Wayne-Anson-\nRichmond-Scotland-Hoke-Cumberland-Sampson-\n356 AM EST Tue Dec 15 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nThere is a Marginal risk (Level 1 of 5) for most of the region this\nafternoon and early evening. The main hazard will be the potential\nfor damaging wind gusts along a line of showers and thunderstorms.\nThe main timing is expected to be between noon and 300 PM in the\nwestern Piedmont, and 200 PM through 600 PM elsewhere. \n\n.DAYS TWO THROUGH SEVEN...Wednesday through Monday.\n\nThe coldest night of the early winter season thus far will come\nWednesday night when lows fall into the 18 to 25 degree range. \n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n\npwb\n"
   },
   "twoat": {
    "text": "\u0001\n493 \nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams\n\n\u0003",
-   "fetched": "2026-12-15T06:46:23Z"
+   "fetched": "2026-12-16T04:23:45Z"
   }
  },
  "health": {
@@ -832,241 +966,241 @@
    "status": "ok",
    "message": "",
    "items": 0,
-   "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "events": 2,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "nws_forecast": {
    "status": "ok",
    "message": "",
    "items": 6,
-   "events": 1,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "events": 0,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "nws_products": {
    "status": "ok",
    "message": "",
    "items": 2,
    "events": 2,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "nhc_two": {
    "status": "ok",
    "message": "",
    "items": 1,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "usgs_gauges": {
    "status": "ok",
    "message": "",
    "items": 17,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "usdm": {
    "status": "ok",
    "message": "",
    "items": 5,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "city_durham": {
    "status": "ok",
    "message": "",
    "items": 23,
-   "events": 3,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "events": 0,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "federal_register": {
    "status": "ok",
    "message": "",
-   "items": 4,
+   "items": 3,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "openfema": {
    "status": "ok",
    "message": "",
    "items": 0,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "airnow": {
    "status": "ok",
    "message": "",
-   "items": 3,
+   "items": 4,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "ncga": {
    "status": "ok",
    "message": "",
-   "items": 3,
-   "events": 1,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "items": 7,
+   "events": 2,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "cdc_han": {
    "status": "ok",
    "message": "",
    "items": 10,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:cdc_phep_program": {
    "status": "ok",
    "message": "",
    "items": 62,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:cdc_rrf": {
    "status": "ok",
    "message": "",
    "items": 53,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:nc_phpr": {
    "status": "ok",
    "message": "",
    "items": 68,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:nc_measles": {
    "status": "ok",
    "message": "",
    "items": 109,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:nc_resp_dashboard": {
    "status": "ok",
    "message": "",
    "items": 148,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:nc_resp_detail": {
    "status": "ok",
    "message": "",
    "items": 120,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:fluview": {
    "status": "ok",
    "message": "",
-   "items": 498,
-   "events": 1,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "items": 497,
+   "events": 0,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:beacon_us": {
    "status": "ok",
    "message": "",
-   "items": 53,
-   "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "items": 80,
+   "events": 1,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:ncagr_hpai": {
    "status": "ok",
    "message": "",
    "items": 76,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:ncdhhs_press": {
    "status": "ok",
    "message": "",
    "items": 57,
    "events": 1,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:ncdeq_press": {
    "status": "ok",
    "message": "",
    "items": 62,
    "events": 1,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:ncdrought": {
    "status": "ok",
    "message": "",
    "items": 134,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:ncagr_press": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:ncfs_fire_danger": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:nc_daq_forecast": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:aspr_newsroom": {
    "status": "error",
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aspr.gov/news-updates/newsroom",
    "items": null,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
+   "last_attempt": "2026-12-16T04:23:45Z",
    "last_success": "2026-12-03T11:42:35Z"
   },
   "page:durham_county_news": {
    "status": "ok",
    "message": "",
    "items": 85,
-   "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "events": 1,
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   },
   "page:duke_health_news": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-15T06:46:23Z",
-   "last_success": "2026-12-15T06:46:23Z"
+   "last_attempt": "2026-12-16T04:23:45Z",
+   "last_success": "2026-12-16T04:23:45Z"
   }
  }
 }
