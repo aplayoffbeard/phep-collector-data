@@ -1,9 +1,69 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T16:35:31Z",
+ "generated_at": "2026-12-24T22:01:36Z",
  "window_hours": 72,
  "notes": "events: changes detected by the collector in the last window_hours, newest first. Filter by detected_at against the scan's own lookback window. active: current state of each tracked condition. context: latest NWS text products for interpretation. health: per-source status; anything not ok is a GAP.",
  "events": [
+  {
+   "detail": {
+    "id": "e0ab9edc-1988-4fcc-b03a-2ba18ad62487"
+   },
+   "detected_at": "2026-12-24T22:01:36Z",
+   "id": "nws_products:3d7803fff012",
+   "issued_at": "2026-12-24T19:11:00+00:00",
+   "key": "AFD",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New AFD from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
+  },
+  {
+   "detail": {
+    "id": "04a8e239-52f0-4a2e-8566-f12f732011e5"
+   },
+   "detected_at": "2026-12-24T22:01:36Z",
+   "id": "nws_products:4c41cc39f2c8",
+   "issued_at": "2026-12-24T19:19:00+00:00",
+   "key": "HWO",
+   "kind": "new_product",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": null,
+   "section": "CONTEXT",
+   "source": "nws_products",
+   "title": "New HWO from NWS RAH",
+   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
+  },
+  {
+   "detail": {
+    "action_stage_ft": null,
+    "at_action": false,
+    "name": "NORTHEAST CREEK AT SR1100 NR GENLEE, NC",
+    "rapid_rise": false,
+    "rise_ft": 0.0,
+    "rise_hours": 24.0,
+    "site": "USGS-0209741955",
+    "stage_ft": 7.68,
+    "time": "2026-12-24T21:45:00+00:00",
+    "url": "https://waterdata.usgs.gov/monitoring-location/0209741955/"
+   },
+   "detected_at": "2026-12-24T22:01:36Z",
+   "id": "usgs_gauges:e8d40a9850b3",
+   "issued_at": "2026-12-24T21:45:00+00:00",
+   "key": "USGS-0209741955:rapid_rise",
+   "kind": "cleared",
+   "priority": 3,
+   "priority_label": "routine",
+   "rule": "rapid_rise",
+   "section": "HAZARD",
+   "source": "usgs_gauges",
+   "title": "NORTHEAST CREEK AT SR1100 NR GENLEE, NC: no longer rose 0.0 ft in 24 h",
+   "url": "https://waterdata.usgs.gov/monitoring-location/0209741955/"
+  },
   {
    "detail": {
     "action_stage_ft": null,
@@ -660,116 +720,6 @@
    "source": "page:beacon_us",
    "title": "BEACON US outbreak reports: 3 new line(s) on page",
    "url": "https://beaconbio.org/en?search=&locations=8c348b43-d00a-48b6-90e6-01254a59d109"
-  },
-  {
-   "detail": {
-    "crossed": true,
-    "dates": [
-     "2026-12-22"
-    ],
-    "label": "Rain 2 inches or more in 72 hours",
-    "op": "ge",
-    "previous_worst": 1.39,
-    "report": "events",
-    "threshold": 2.0,
-    "unit": "in",
-    "worst": 2.2,
-    "worst_time": "2026-12-22T06:00:00Z"
-   },
-   "detected_at": "2026-12-21T19:08:26Z",
-   "id": "nws_forecast:10b0ba0886bc",
-   "issued_at": "2026-12-21T18:21:22+00:00",
-   "key": "heavy_rain_72h",
-   "kind": "crossed",
-   "priority": 2,
-   "priority_label": "notable",
-   "rule": "heavy_rain_72h",
-   "section": "HAZARD",
-   "source": "nws_forecast",
-   "title": "Rain 2 inches or more in 72 hours: forecast 2.2 in on 2026-12-22",
-   "url": "https://forecast.weather.gov/zipcity.php?inputstring=27701"
-  },
-  {
-   "detail": {
-    "id": "68fdee3a-5516-49c8-bd0e-e5ce19336bb9"
-   },
-   "detected_at": "2026-12-21T19:08:26Z",
-   "id": "nws_products:fd8a222cb375",
-   "issued_at": "2026-12-21T18:22:00+00:00",
-   "key": "AFD",
-   "kind": "new_product",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CONTEXT",
-   "source": "nws_products",
-   "title": "New AFD from NWS RAH",
-   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDRAH"
-  },
-  {
-   "detail": {
-    "id": "73347e04-541b-4f50-8151-514e269b8547"
-   },
-   "detected_at": "2026-12-21T19:08:26Z",
-   "id": "nws_products:3c63196541c7",
-   "issued_at": "2026-12-21T07:56:00+00:00",
-   "key": "HWO",
-   "kind": "new_product",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CONTEXT",
-   "source": "nws_products",
-   "title": "New HWO from NWS RAH",
-   "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=HWORAH"
-  },
-  {
-   "detail": {
-    "added_count": 3,
-    "added_lines": [
-     "Florida, USA, reports 740 locally acquired dengue cases, concentrated in Hillsborough and Pinellas counties.",
-     "MON 21 DEC 2026",
-     "Dengue, USA (12 reports)"
-    ],
-    "category": "surveillance",
-    "removed_count": 2
-   },
-   "detected_at": "2026-12-21T19:08:26Z",
-   "id": "page:beacon_us:88202a495276",
-   "issued_at": null,
-   "key": "beacon_us",
-   "kind": "page_changed",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CANDIDATE",
-   "source": "page:beacon_us",
-   "title": "BEACON US outbreak reports: 3 new line(s) on page",
-   "url": "https://beaconbio.org/en?search=&locations=8c348b43-d00a-48b6-90e6-01254a59d109"
-  },
-  {
-   "detail": {
-    "added_count": 3,
-    "added_lines": [
-     "Fisheries ask public to report cold stunned trout",
-     "December 21, 2026",
-     "The NC Department of Environmental Quality\u2019s Division of Marine Fisheries (DMF) wants to remind the public to report any cold stunned Spotted Seatrout they may see in North Carolina coastal waters this winter."
-    ],
-    "category": "news",
-    "removed_count": 2
-   },
-   "detected_at": "2026-12-21T19:08:26Z",
-   "id": "page:ncdeq_press:68b3cabfcbcf",
-   "issued_at": null,
-   "key": "ncdeq_press",
-   "kind": "page_changed",
-   "priority": 3,
-   "priority_label": "routine",
-   "rule": null,
-   "section": "CANDIDATE",
-   "source": "page:ncdeq_press",
-   "title": "NC DEQ press releases: 3 new line(s) on page",
-   "url": "https://www.deq.nc.gov/news/press-release"
   }
  ],
  "active": {
@@ -779,7 +729,7 @@
     "crossed": true,
     "worst": 23.0,
     "unit": "f",
-    "worst_time": "2026-12-26T00:00:00Z",
+    "worst_time": "2026-12-31T00:00:00Z",
     "dates": [
      "2026-12-25",
      "2026-12-30"
@@ -793,9 +743,8 @@
     "crossed": true,
     "worst": 23.0,
     "unit": "f",
-    "worst_time": "2026-12-26T00:00:00Z",
+    "worst_time": "2026-12-31T00:00:00Z",
     "dates": [
-     "2026-12-24",
      "2026-12-25",
      "2026-12-26",
      "2026-12-27",
@@ -832,9 +781,9 @@
    },
    "damaging_wind": {
     "crossed": false,
-    "worst": 23.0,
+    "worst": 25.3,
     "unit": "mph",
-    "worst_time": "2026-12-24T18:00:00Z",
+    "worst_time": "2026-12-25T17:00:00Z",
     "dates": [],
     "threshold": 45.0,
     "op": "ge",
@@ -843,9 +792,9 @@
    },
    "heavy_rain_72h": {
     "crossed": false,
-    "worst": 1.43,
+    "worst": 1.11,
     "unit": "in",
-    "worst_time": "2026-12-24T12:00:00Z",
+    "worst_time": "2026-12-25T00:00:00Z",
     "dates": [],
     "threshold": 2.0,
     "op": "ge",
@@ -857,9 +806,9 @@
    {
     "site": "USGS-0209741090",
     "name": "CROOKED CREEK AT SCOTT KING ROAD NEAR BLANDS, NC",
-    "stage_ft": 2.57,
-    "time": "2026-12-24T16:25:00+00:00",
-    "rise_ft": 0.69,
+    "stage_ft": 2.45,
+    "time": "2026-12-24T21:50:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -869,9 +818,9 @@
    {
     "site": "USGS-0208675010",
     "name": "ELLERBE CREEK AT CLUB BOULEVARD AT DURHAM, NC",
-    "stage_ft": 1.6,
-    "time": "2026-12-24T16:25:00+00:00",
-    "rise_ft": 0.55,
+    "stage_ft": 1.47,
+    "time": "2026-12-24T21:50:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -881,9 +830,9 @@
    {
     "site": "USGS-02086849",
     "name": "ELLERBE CREEK NEAR GORMAN, NC",
-    "stage_ft": 2.24,
-    "time": "2026-12-24T16:00:00+00:00",
-    "rise_ft": 1.28,
+    "stage_ft": 2.02,
+    "time": "2026-12-24T21:00:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -893,9 +842,9 @@
    {
     "site": "USGS-02085039",
     "name": "ENO RIVER AT COLE MILL RD NR HUCKLEBERRY SPRING",
-    "stage_ft": 2.99,
-    "time": "2026-12-24T16:25:00+00:00",
-    "rise_ft": 0.81,
+    "stage_ft": 2.97,
+    "time": "2026-12-24T21:50:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -905,9 +854,9 @@
    {
     "site": "USGS-02085070",
     "name": "ENO RIVER NEAR DURHAM, NC",
-    "stage_ft": 3.13,
-    "time": "2026-12-24T16:20:00+00:00",
-    "rise_ft": 0.84,
+    "stage_ft": 3.04,
+    "time": "2026-12-24T21:50:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -917,9 +866,9 @@
    {
     "site": "USGS-02085500",
     "name": "FLAT RIVER AT BAHAMA, NC",
-    "stage_ft": 2.49,
-    "time": "2026-12-24T15:45:00+00:00",
-    "rise_ft": 1.21,
+    "stage_ft": 2.52,
+    "time": "2026-12-24T21:45:00+00:00",
+    "rise_ft": 0.03,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -929,9 +878,9 @@
    {
     "site": "USGS-02086500",
     "name": "FLAT RIVER AT DAM NEAR BAHAMA, NC",
-    "stage_ft": 1.9,
-    "time": "2026-12-24T15:45:00+00:00",
-    "rise_ft": 0.73,
+    "stage_ft": 2.59,
+    "time": "2026-12-24T21:45:00+00:00",
+    "rise_ft": 0.69,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -941,9 +890,9 @@
    {
     "site": "USGS-02086799",
     "name": "GOOSE CREEK AT CAMDEN AVENUE AT DURHAM, NC",
-    "stage_ft": 2.28,
-    "time": "2026-12-24T15:30:00+00:00",
-    "rise_ft": 0.59,
+    "stage_ft": 2.06,
+    "time": "2026-12-24T21:30:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -953,9 +902,9 @@
    {
     "site": "USGS-0208700550",
     "name": "LITTLE LICK CREEK AT NC HWY 98 AT OAK GROVE, NC",
-    "stage_ft": 3.04,
-    "time": "2026-12-24T16:25:00+00:00",
-    "rise_ft": 1.73,
+    "stage_ft": 2.63,
+    "time": "2026-12-24T21:50:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -965,9 +914,9 @@
    {
     "site": "USGS-0208524975",
     "name": "LITTLE R BL LITTLE R TRIB AT FAIRNTOSH, NC",
-    "stage_ft": 2.78,
-    "time": "2026-12-24T15:45:00+00:00",
-    "rise_ft": 0.07,
+    "stage_ft": 2.75,
+    "time": "2026-12-24T21:45:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -977,9 +926,9 @@
    {
     "site": "USGS-0208521324",
     "name": "LITTLE RIVER AT SR1461 NEAR ORANGE FACTORY, NC",
-    "stage_ft": 1.62,
-    "time": "2026-12-24T16:15:00+00:00",
-    "rise_ft": 1.05,
+    "stage_ft": 2.07,
+    "time": "2026-12-24T21:15:00+00:00",
+    "rise_ft": 0.45,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -989,9 +938,9 @@
    {
     "site": "USGS-02097314",
     "name": "NEW HOPE CREEK NEAR BLANDS, NC",
-    "stage_ft": 6.23,
-    "time": "2026-12-24T15:30:00+00:00",
-    "rise_ft": 1.72,
+    "stage_ft": 6.56,
+    "time": "2026-12-24T21:30:00+00:00",
+    "rise_ft": 0.33,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1001,21 +950,21 @@
    {
     "site": "USGS-0209741955",
     "name": "NORTHEAST CREEK AT SR1100 NR GENLEE, NC",
-    "stage_ft": 8.01,
-    "time": "2026-12-24T15:45:00+00:00",
-    "rise_ft": 3.77,
+    "stage_ft": 7.68,
+    "time": "2026-12-24T21:45:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
-    "rapid_rise": true,
+    "rapid_rise": false,
     "url": "https://waterdata.usgs.gov/monitoring-location/0209741955/"
    },
    {
     "site": "USGS-0209741387",
     "name": "NORTHEAST CREEK TRIB AT SR1182 NR LOWES GROVE, NC",
-    "stage_ft": 3.77,
-    "time": "2026-12-24T15:45:00+00:00",
-    "rise_ft": 1.62,
+    "stage_ft": 3.52,
+    "time": "2026-12-24T21:45:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1025,9 +974,9 @@
    {
     "site": "USGS-0209722970",
     "name": "SANDY CREEK AT CORNWALLIS RD NEAR DURHAM, NC",
-    "stage_ft": 2.8,
-    "time": "2026-12-24T15:45:00+00:00",
-    "rise_ft": 0.75,
+    "stage_ft": 2.57,
+    "time": "2026-12-24T21:45:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1037,9 +986,9 @@
    {
     "site": "USGS-02097280",
     "name": "THIRD FORK CR AT WOODCROFT PARKWAY NR BLANDS, NC",
-    "stage_ft": 2.05,
-    "time": "2026-12-24T16:00:00+00:00",
-    "rise_ft": 0.72,
+    "stage_ft": 2.02,
+    "time": "2026-12-24T21:00:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1049,9 +998,9 @@
    {
     "site": "USGS-0209725960",
     "name": "THIRD FORK CREEK AT M.L. KING PARKWAY AT DURHAM,NC",
-    "stage_ft": 1.59,
-    "time": "2026-12-24T16:20:00+00:00",
-    "rise_ft": 1.18,
+    "stage_ft": 1.12,
+    "time": "2026-12-24T21:50:00+00:00",
+    "rise_ft": 0.0,
     "rise_hours": 24.0,
     "action_stage_ft": null,
     "at_action": false,
@@ -1181,18 +1130,18 @@
  },
  "context": {
   "afd": {
-   "id": "e522bd77-ea05-40b6-8e86-eb3f121dfeba",
-   "issued": "2026-12-24T11:39:00+00:00",
-   "text": "\n000\nFXUS62 KRAH 241139\nAFDRAH\n\nArea Forecast Discussion \nNational Weather Service Raleigh NC \n640 AM EST Thu Dec 24 2026\n\n.WHAT HAS CHANGED...\n\n* The severe weather threat across the Coastal Plain and Sandhills \n  has lingered well into the overnight but should be diminishing \n  over the next hour or two. \n* Another 0.5 to 1.25 inches of rain is expected today resulting in \n  storm total amounts of 1.5 to 3 inches with localized spots or \n  around 4 inches. \n* Temperatures on Christmas day and Christmas night have trended a \n  little colder. \n\n&&\n\n.KEY MESSAGES...\nAs of 305 AM Thursday...\n\n1) A storm system will bring additional rounds of rain to the area \nthrough tonight with storm total rain amounts of 1.5 to 3 inches, a \nmarginal risk of severe storms very early this morning and again \nfrom mid morning through mid afternoon, and a remote chance of a \nlittle rain/snow mix as the precipitation ends late tonight.\n\n2) Turning colder for Christmas day with highs of 40 to 45 and \ndaytime wind chill values in the 30s. Lows Christmas night will fall \nwell into the 20s. \n\n3) Another round of precipitation is expected Sunday into Sunday \nnight.\n\n&&\n\n.DISCUSSION...\nAs of 305 AM Thursday...\n\nKEY MESSAGE 1... A storm system will bring additional rounds of rain \nto the area through tonight with storm total rain amounts of 1.5 to \n3 inches, a marginal risk of severe storms very early this morning \nand again from mid morning through mid afternoon, and a remote \nchance of a little rain/snow mix as the precipitation ends late \ntonight.  \n\nLarge scale forcing for ascent triggered but strong low-level warm \nadvection, significant height falls, a strong mid and upper level \njet and a cold front will produce multiple areas and rounds of rain \nacross central NC through late tonight. \n\nRainfall/flooding: Rainfall totals across central NC have generally \nranged between 0.75 and 1.5 inches with the greatest amounts \ngenerally across the Coastal Plain where a few locations east of I-\n95 have likely received more than 2 inches. The showers and embedded \nthunderstorms early this morning should shift east away from central \nNC just before daybreak providing a brief lull before additional \nshowers and an embedded band or clusters of heavier rain and \nthunderstorms push east during the mid morning through mid afternoon \nas a cold front moves across the area. Expect another brief lull \nbefore the final round of mainly stratiform rain develops ahead of \nthe upper trough. This rain should end from west to east beginning \naround midnight in the Triad, 2 to 4 am in the Triangle and around \n4am in the Coastal Plain. Storm total rain amounts should generally \nrange from 1.5 to 3 inches with a few locations approaching 4 \ninches, mainly across the east. Given the long duration event and \nthe breaks between heavier periods of rain, the flooding risk should \nlargely be confined to localized areas and poor drainage locations. \nWhile significant rises are expected on area rivers, most stages \nshould crest near or just short of action stage. \n\nSevere weather threat: The initial risk for severe weather should be \nwrapping up over the next few hours as a brief window with very \nmarginal instability and strong shear across the Coastal Plain and \nSandhills supports some rotating storms with a risk of some isolated \nwind damage or a brief tornado. Another possible episode of severe \nweather is possible from mid morning through mid afternoon as a band \nof deeper convection pushes east across the area. The main threat \narea is near and mainly east of U.S. route 1 with a primary threat \nof damaging wind gusts. \n\nWintry precipitation: Much colder and drier air will surge east \nacross the area this evening and tonight as the post frontal band of \nprecipitation shifts east. Falling temperatures in the 30s will \nchase the precipitation as it ends. There is still a remote chance \nthat a little wet snow may mix with the rain for a short period \nbefore the precipitation ends across the Piedmont and northern \nCoastal Plain during the pre-dawn hours Christmas morning. This is \nstill a remote possibility and a conversational event. \n\nKEY MESSAGE 2... Turning colder for Christmas day with highs of 40 \nto 45 and daytime wind chill values in the 30s. Lows Christmas night \nwill fall well into the 20s. \n\nA transient cold air mass will make a brief appearance across \ncentral NC on Christmas Day. Morning low level thickness values will \nrange from 1275 to 1285 meters which will support highs of 40 to 45 \ndespite lots of sunshine. These highs are about 10 degrees below \naverage. A chilly west breeze will result in daytime wind chill \nvalues in the 30s. It will be chilly on Christmas night with lows in \nthe lower to mid 20s. \n\nKEY MESSAGE 3... Another round of precipitation is expected Sunday \ninto Sunday night. \n\nAloft, a s/w disturbance, which should come onshore over nrn CA/OR \non Fri, will track ewd across the CONUS, amplifying over the Plains \nand MS Valley Sat night. A closed low will form within the s/w as it \nswings ewd across the region Sun/Sun night, possibly becoming a bit \nnegatively tilted as it moves across the region. At the surface, \nhigh pressure tracking newd over the Southeast and srn mid-Atlantic \nFri night/Sat will shift offshore Sat night. Meanwhile, a frontal \nsystem develops over the Plains and tracks ewd across the MS Valley, \nwith the low occluding over the TN Valley Sat night/Sun, while a \nsecondary low develops along the Gulf Coast. The secondary low \nshould track ewd across the Southeast US then newd along the East \nCoast Sun/Sun night, bombing out along/off the mid-Atlantic coast \nSun night/Mon. For now it appears much of cntl NC should remain on \nthe cool side of the system, though that probability decrease with \neastward extent. There are still some timing/amplitude/track \ndifferences (wrt the s/w and closed low aloft, and the surface low) \namongst the medium-range guidance. Confidence and chances of \nprecipitation (for now largely liquid, though a brief mix with snow \ncannot be completely ruled out at this time) for Sun/Sun night \ncontinue to increase, with amounts still uncertain. \n\nThe s/w and associated precipitation should lift newd away from the \narea on Mon, while another s/w low drops south across the upr MS \nValley. This second low will swing ewd across the Great Lakes/OH \nValley and nrn Mid-Atlantic/Northeast Tue/Tue night. Little to no \nprecipitation currently expected across cntl NC with this second \nsystem.\n&&\n\n.AVIATION /12Z THURSDAY THROUGH MONDAY/...\nAs of 640 AM Thursday...\n\nWidespread IFR to MVFR conditions with CIG restrictions in areas of \nrain and showers are noted across central NC early this morning, \nCIGS are somewhat better across the southern Coastal Plain. \n\nAfter a brief lull a early this morning, another round of showers \nand possibly a few thunderstorms are redeveloping and spreading \nacross central NC this morning. The precipitation should move east \nacross the area during the morning through the mid afternoon hours. \nExpect the thunderstorms to be isolated so won't include them in the \nterminals for now. After the convection pushes east by mid \nafternoon, expect another brief lull before a final round of mainly \nlight rain develops late this afternoon and evening and continues \ninto the early morning hours before ending from west to east before \ndaybreak. This stratiform rain is apt to push restrictions lower \nagain and into the IFR and possibly LIFR overnight before improving \nlate in the overnight.  \n\nOutlook: Conditions will improve from west to east early Friday \nmorning with VFR conditions expected at daybreak and continuing \nthrough late Saturday. Another storm system could bring another \nround of rainfall and possibly some adverse aviation conditions to \nthe area on Sunday into Monday.\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...Blaes/KCP\nAVIATION...Blaes\n"
+   "id": "e0ab9edc-1988-4fcc-b03a-2ba18ad62487",
+   "issued": "2026-12-24T19:11:00+00:00",
+   "text": "\n000\nFXUS62 KRAH 241911\nAFDRAH\n\nArea Forecast Discussion \nNational Weather Service Raleigh NC \n210 PM EST Thu Dec 24 2026\n\n.WHAT HAS CHANGED...\n\n* The threat for severe weather this afternoon has shifted nearly \n  entirely to eastern North Carolina.\n* Some places could see a few snowflakes as precipitation begins \n  Sunday morning before all precipitation changes over to snow.\n* Increased chances and totals for precipitation Sunday and Sunday \n  night.\n\n&&\n\n.KEY MESSAGES...\nAs of 210 PM Thursday...\n\n1) A storm system will continue moving across the region, bringing \nadditional rain this afternoon and tonight, a small chance for flash \nflooding, an isolated chance for a severe thunderstorm, and a small \nchance of a little rain/snow mix as the precipitation ends late \ntonight.\n\n2) Christmas will be chilly with highs only expected to reach the \nlow to mid 40s. All locations will fall into the 20s that night.\n\n3) A series of disturbances will bring more chances for \nprecipitation Sun/Sun night and again on Tuesday. Mostly rain is \nexpected.\n\n&&\n\n.DISCUSSION...\nAs of 210 PM Thursday...\n\nKEY MESSAGE 1... A storm system will continue moving across the \nregion, bringing additional rain this afternoon and tonight, a small \nchance for flash flooding, an isolated chance for a severe \nthunderstorm, and a small chance of a little rain/snow mix as the \nprecipitation ends late tonight.\n\nAs of 2pm, most of the convectively driven rainfall has moved into \neastern North Carolina. Over the next several hours, rain of a more \nstratiform nature will continue to overspread the area, with the \nforcing coming from the upper level trough. The rain will continue \nthrough the evening, ending from west to east overnight.\n\nFlooding: Flood advisories/warnings have been issued near the North \nCarolina mountains and along the coastline, but were not needed \nacross central North Carolina. Rain rates have not been as high \nacross the central part of the state, despite most locations \nreceiving multiple inches of rain. An additional half inch to one \ninch of rainfall is expected. While much of the area remains under a \nmarginal (level 1 of 4) risk for excessive rainfall from WPC, this \nthreat appears to have moved to the east with the convective \nrainfall.\n\nSevere weather: Similar to the flooding threat, this threat also has \nmoved to the east during the course of the day, with the latest SPC \nupdate barely clipping easternmost parts of the forecast area with a \nmarginal (level 1 of 5) risk. The primary threat would be damaging \nwind gusts.\n\nPrecipitation type: For the last several days, models have indicated \nthat some snow could mix in with rain as precipitation comes to an \nend, particularly to the west of the Triangle. This potential still \nremains, but typically in these situations, the cold air is chasing \nthe moisture, and usually only results in conversational snow. \nConsidering ground temperatures are in the 50s and 60s and last \nnight's lows were in the 50s, any snow that occurs would have a \nminimal chance of sticking to the ground unless it came in a burst. \nFinally, there is the potential that even if snow does not stick to \nthe ground when falling, where overnight temperatures fall below \nfreezing (primarily north and west of Raleigh), standing water from \nthe rainfall over the last 2 days could result in some icy patches \non area roadways Friday morning.\n\n\nKEY MESSAGE 2... Christmas will be chilly with highs only expected \nto reach the low to mid 40s. All locations will fall into the 20s \nthat night.\n\nChristmas will be much colder than previous days, with highs only \nexpected to rise into the low to mid 40s. Wind gusts up to 20 mph \nshould help to dry area roadways from the rain over the last 2 days. \nHowever, Christmas night will also be much colder than previous \nnight, with lows dropping into the low to mid 20s. Any remaining \nrainfall on area roadways will freeze overnight.\n\n\nKEY MESSAGE 3... A series of disturbances will bring more chances \nfor precipitation Sun/Sun night and again on Tuesday. Mostly rain is \nexpected.\n\nA pair of initially low-amplitude shortwave troughs will approach \nthe region and bring precipitation chances to the Carolinas. The \nfirst will shift into the central/southern Plains Sat, pivot across \nthe MS Valley, transitioning to a negative tilt as it shifts across \nthe Southeast and southern Mid-Atlantic Sun into Sun night. Cool and \ndry surface high pressure will lose its grip on the Carolinas and \nstretch out across the northern Atlantic. Weak low pressure \naccompanying the shortwave trough will shift from the lower MS \nValley early Sun morning before transferring energy towards a \ndeepening low off the Mid-Atlantic coast with rapid deepening \nexpected as its lifts just off the Northeast coast into Mon morning. \nThis first system will likely result in the trailing system to be \nrather moisture starved and overall less chances of precipitation \nfor inland areas of the Carolinas.\n\nStrengthening WAA, most of which directed towards the Carolina \ncoast, strong dynamic forcing from 80-120m H5 height falls and \nfavorable position within the left-exit region of the upper-lvl jet \nstreak will bring a good chance for a period of mostly light rain to \nthe region Sun into Sun night. Where the area of low pressure \ninitially develops and how quickly it strengthens off/near the \nCarolina coast will play a large role in the amount of precipitation \ncentral NC receives. Marginal low/mid-lvl thicknesses will likely \nresult in mostly liquid precipitation, especially with the limited \nmoisture return to keep precip rates down. However, long-range \ndeterministic soundings from the global models suggest these \nmarginal partial thicknesses will be susceptible to be overcome by \nany moderate to heavy precip rates. Surface dew points in the teens \nto 20s preceding the event, although gradual moisture return into \nthe mid/upper 20s is expected, will allow for some degree of dynamic \ncooling of the thermo-profile that could overcome marginally above \nfreezing wet-bulb temps and result in a mix/changeover with trace \nsnow, most probable in the climatologically favored north and west \nof the I-85 corridor. There are too many uncertainties at this \ntimeframe to start advertising snow especially with the most likely \nscenario still all rain, difficulty in cold-air-chasing-precip \nscenarios to produce measurable snow, and poor diurnal timing; \nhowever these systems will be a pattern to watch given the strong \nforcing and marginal thermodynamic environment, although the \ntrailing system will likely be severely moisture starved.\n\n&&\n\n.AVIATION /18Z THURSDAY THROUGH TUESDAY/...\nAs of 210 PM Thursday...\n\nMostly very light rain/drizzle is periodically spreading across the \narea in waves from the south-southwest. Consolidated pockets of \nrain, similar to what is currently moving through the Triad \nterminals, will become more widespread late this afternoon and \npersist into the overnight period. The leading edge of the cold \nfront, which has rounded the southern Appalachians and is pushing \neastward and bringing gusty winds, primarily through the Triad and \neventually around FAY. Cigs behind the departing pre-frontal \nboundary, now exiting the Coastal Plain, has brought widespread VFR \nconditions briefly to all terminals this afternoon. Conditions are \nexpected to again deteriorate through this evening and by tonight \nahead of and especially behind the NW wind shift as the cold front \ntraverses the mountains. Steady light/moderate rain will likely \ncontinue around midnight before gradually shifting eastward and \nclearing all terminals by sunrise Christmas morning.\n\nAs precipitation comes to an end across the forecast area, some \nforecast guidance suggests a brief changeover/mix with snow is \npossible (5-20% chance at the northern terminals, with highest \nchances at the Triad terminals). This short duration mix with snow \nmay result in IFR/LIFR vsby if concentration/rates are great enough \nto survive the shallow warm layer near the surface. VFR conditions \nare expected to prevail Christmas Day with gusty westerly winds and \nperhaps a brief period of low-lvl turbulence in the late morning \nhours. \n\nOutlook: Another storm system is likely to bring another round of \nrainfall and possibly some adverse aviation conditions to the area \non Sunday into Monday, with another, likely less impactful system, \nclose on its heels on Tuesday.\n\n&&\n\n.RAH WATCHES/WARNINGS/ADVISORIES...\nNone.\n\n&&\n\n$$\n\nDISCUSSION...Green/AS\nAVIATION...AS\n"
   },
   "hwo": {
-   "id": "3177f27f-c5af-4c7f-b513-1fc7c44ee04b",
-   "issued": "2026-12-24T10:39:00+00:00",
-   "text": "\n000\nFLUS42 KRAH 241039\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n539 AM EST Thu Dec 24 2026\n\nNCZ008>011-024>028-040>043-075>078-084>086-088-089-251045-\nGranville-Vance-Warren-Halifax-Orange-Durham-Franklin-Nash-Edgecombe-\nChatham-Wake-Johnston-Wilson-Moore-Lee-Harnett-Wayne-Richmond-\nScotland-Hoke-Cumberland-Sampson-\n539 AM EST Thu Dec 24 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nMultiple rounds of rain and possibly a few thunderstorms will move\nacross the area through tonight. A few storms may become strong to \nsevere this morning through mid afternoon, with a primary threat of \ndamaging winds, with the greatest risk near and east of I-95. The \nrain may be locally heavy at times as well which could result in \nsome localized flooding of low lying and poor drainage areas. \n\n.DAYS TWO THROUGH SEVEN...Friday through Wednesday.\n\nHazardous weather is not expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n\nNCZ007-021>023-038-039-073-074-083-251045-\nPerson-Forsyth-Guilford-Alamance-Davidson-Randolph-Stanly-Montgomery-\nAnson-\n539 AM EST Thu Dec 24 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...Today and tonight.\n\nMultiple rounds of rain and possibly a thunderstorm will move across\nthe area through tonight. The rain may be locally heavy at times\nwhich\ncould result in some localized flooding of low lying and poor \ndrainage areas.\n\n.DAYS TWO THROUGH SEVEN...Friday through Wednesday.\n\nHazardous weather is not expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n"
+   "id": "04a8e239-52f0-4a2e-8566-f12f732011e5",
+   "issued": "2026-12-24T19:19:00+00:00",
+   "text": "\n000\nFLUS42 KRAH 241919\nHWORAH\n\nHazardous Weather Outlook\nNational Weather Service Raleigh NC\n219 PM EST Thu Dec 24 2026\n\nNCZ007>011-021>028-038>043-073>078-083>086-088-089-251200-\nPerson-Granville-Vance-Warren-Halifax-Forsyth-Guilford-Alamance-\nOrange-Durham-Franklin-Nash-Edgecombe-Davidson-Randolph-Chatham-Wake-\nJohnston-Wilson-Stanly-Montgomery-Moore-Lee-Harnett-Wayne-Anson-\nRichmond-Scotland-Hoke-Cumberland-Sampson-\n219 PM EST Thu Dec 24 2026\n\nThis Hazardous Weather Outlook is for central North Carolina.\n\n.DAY ONE...This afternoon and tonight.\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Friday through Wednesday.\n\nNo hazardous weather is expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time.\n\n$$\n"
   },
   "twoat": {
    "text": "\u0001\n493 \nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams\n\n\u0003",
-   "fetched": "2026-12-24T16:35:31Z"
+   "fetched": "2026-12-24T22:01:36Z"
   }
  },
  "health": {
@@ -1201,223 +1150,223 @@
    "message": "",
    "items": 0,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "nws_forecast": {
    "status": "ok",
    "message": "",
    "items": 6,
-   "events": 1,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "events": 0,
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "nws_products": {
    "status": "ok",
    "message": "",
    "items": 2,
    "events": 2,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "nhc_two": {
    "status": "ok",
    "message": "",
    "items": 1,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "usgs_gauges": {
    "status": "ok",
    "message": "",
    "items": 17,
    "events": 1,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "usdm": {
    "status": "ok",
    "message": "",
    "items": 6,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "city_durham": {
    "status": "ok",
    "message": "",
    "items": 23,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "federal_register": {
    "status": "ok",
    "message": "",
    "items": 3,
-   "events": 2,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "events": 0,
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "openfema": {
    "status": "ok",
    "message": "",
    "items": 0,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "airnow": {
    "status": "ok",
    "message": "",
    "items": 3,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "ncga": {
    "status": "ok",
    "message": "",
    "items": 6,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "cdc_han": {
    "status": "ok",
    "message": "",
    "items": 10,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:cdc_phep_program": {
    "status": "ok",
    "message": "",
    "items": 62,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:cdc_rrf": {
    "status": "ok",
    "message": "",
    "items": 53,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:nc_phpr": {
    "status": "ok",
    "message": "",
    "items": 68,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:nc_measles": {
    "status": "ok",
    "message": "",
    "items": 109,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:nc_resp_dashboard": {
    "status": "ok",
    "message": "",
    "items": 151,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:nc_resp_detail": {
    "status": "ok",
    "message": "",
    "items": 120,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:fluview": {
    "status": "ok",
    "message": "",
    "items": 505,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:beacon_us": {
    "status": "ok",
    "message": "",
    "items": 83,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:ncagr_hpai": {
    "status": "ok",
    "message": "",
    "items": 76,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:ncdhhs_press": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:ncdeq_press": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:ncdrought": {
    "status": "ok",
    "message": "",
    "items": 124,
-   "events": 1,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "events": 0,
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:ncagr_press": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:ncfs_fire_danger": {
    "status": "ok",
    "message": "",
    "items": 45,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:nc_daq_forecast": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:aspr_newsroom": {
    "status": "error",
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aspr.gov/news-updates/newsroom",
    "items": null,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
+   "last_attempt": "2026-12-24T22:01:36Z",
    "last_success": "2026-12-03T11:42:35Z"
   },
   "page:durham_county_news": {
@@ -1425,16 +1374,16 @@
    "message": "",
    "items": 85,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   },
   "page:duke_health_news": {
    "status": "ok",
    "message": "",
    "items": 58,
    "events": 0,
-   "last_attempt": "2026-12-24T16:35:31Z",
-   "last_success": "2026-12-24T16:35:31Z"
+   "last_attempt": "2026-12-24T22:01:36Z",
+   "last_success": "2026-12-24T22:01:36Z"
   }
  }
 }
